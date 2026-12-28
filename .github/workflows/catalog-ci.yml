@@ -1,0 +1,60 @@
+name: Catalog CI
+on:
+  pull_request:
+    branches: [main]
+  merge_group:
+    types: [checks_requested]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: catalog-ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  catalog-validation:
+    name: catalog-validation
+    # Private repository usage can incur cost. Run locally while private.
+    if: ${{ github.event.repository.private == false }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Catalog and policy contracts
+        run: |
+          python3 scripts/build.py --check
+          python3 -m unittest discover -s tests -v
+          node --check docs/editorial.js
+          node --check docs/submission.js
+          node tests/submission.test.js
+          python3 scripts/prepare_web.py
+      - name: Install pinned dependencies
+        working-directory: web
+        run: npm ci --ignore-scripts --no-fund --no-audit
+      - name: Typecheck, test and build static web app
+        working-directory: web
+        run: |
+          npm run typecheck
+          npm test
+          npm run build
+          npm audit --audit-level=low
+      - name: Verify exported routes and ranking
+        run: |
+          python3 scripts/verify_web_export.py
+          python3 scripts/audit_web_seo.py
+      - name: Install browser for responsive and interaction tests
+        working-directory: web
+        run: npx playwright install --with-deps chromium --only-shell
+      - name: Browser smoke tests
+        working-directory: web
+        run: npm run test:e2e

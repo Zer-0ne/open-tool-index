@@ -1,0 +1,77 @@
+name: Deploy catalog to GitHub Pages
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    # Never expose private review content; enable only after public release.
+    if: ${{ github.event.repository.private == false && vars.PAGES_ENABLED == 'true' }}
+    permissions:
+      contents: read
+      pages: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Validate and regenerate source
+        run: |
+          python3 scripts/build.py --check
+          python3 -m unittest discover -s tests -v
+          node tests/submission.test.js
+          python3 scripts/build.py
+      - name: Refresh public GitHub metadata
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh_github.py
+      - name: Build CDN-ready static web app
+        working-directory: web
+        run: |
+          npm ci --ignore-scripts --no-fund --no-audit
+          npm run typecheck
+          npm test
+          npm audit --audit-level=low
+          npm run build
+      - name: Verify export
+        run: |
+          python3 scripts/verify_web_export.py
+          python3 scripts/audit_web_seo.py
+      - name: Browser smoke tests
+        working-directory: web
+        run: |
+          npx playwright install --with-deps chromium --only-shell
+          npm run test:e2e
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: web/out
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to Pages
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
