@@ -95,11 +95,11 @@ test('text spacing and 200% root font scaling reflow; catalog is loaded only on 
  for(const route of ['', 'category/ai-agents/','tool/ollama/','contribute.html']){
    await page.goto(base+route);
    await page.setViewportSize({width:1280,height:900});
-   await page.addStyleTag({content:'html{font-size:200%!important}'});
+   await page.evaluate(()=>{const sheet=new CSSStyleSheet();sheet.replaceSync('html{font-size:200%!important}');document.adoptedStyleSheets=[...document.adoptedStyleSheets,sheet];});
    expect(await page.evaluate(()=>document.documentElement.scrollWidth),route+' 200% root font').toBeLessThanOrEqual(1281);
    await page.goto(base+route);
    await page.setViewportSize({width:390,height:844});
-   await page.addStyleTag({content:'*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}p{margin-bottom:2em!important}'});
+   await page.evaluate(()=>{const sheet=new CSSStyleSheet();sheet.replaceSync('*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}p{margin-bottom:2em!important}');document.adoptedStyleSheets=[...document.adoptedStyleSheets,sheet];});
    expect(await page.evaluate(()=>document.documentElement.scrollWidth),route+' text spacing').toBeLessThanOrEqual(391);
  }
  console.log('200% root font and WCAG text-spacing overrides checked on 4 critical pages; 0 catalog requests before search, 1 afterward.');

@@ -10,6 +10,8 @@ Discover by task. Compare the facts. Contribute something useful.
 
 **32 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-28
 
+**[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
+
 [Explore the index](#the-index) · [Add a tool](CONTRIBUTING.md) · [Machine-readable catalog](catalog.json) · [For agents](llms.txt)
 
 </div>

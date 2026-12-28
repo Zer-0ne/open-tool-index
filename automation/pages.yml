@@ -14,6 +14,9 @@ jobs:
   build:
     # Never expose private review content; enable only after public release.
     if: ${{ github.event.repository.private == false && vars.PAGES_ENABLED == 'true' }}
+    permissions:
+      contents: read
+      pages: read
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
@@ -49,6 +52,7 @@ jobs:
         run: |
           python3 scripts/verify_web_export.py
           python3 scripts/audit_web_seo.py
+          python3 scripts/audit_security_export.py
       - name: Browser smoke tests
         working-directory: web
         run: |

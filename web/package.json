@@ -13,7 +13,8 @@
     "test": "node --import tsx --test tests/*.test.ts*",
     "prebuild": "python3 ../scripts/prepare_web.py",
     "predev": "python3 ../scripts/prepare_web.py",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "postbuild": "python3 ../scripts/harden_export.py"
   },
   "dependencies": {
     "next": "16.5.3",

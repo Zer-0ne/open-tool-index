@@ -92,6 +92,8 @@ def generate(entries):
         '',
         f'**{len(entries)} listings** &nbsp;·&nbsp; **{len(populated)} categories** &nbsp;·&nbsp; Updated {last_checked}',
         '',
+        f'**[Open the live directory →]({SITE})**',
+        '',
         '[Explore the index](#the-index) · [Add a tool](CONTRIBUTING.md) · [Machine-readable catalog](catalog.json) · [For agents](llms.txt)',
         '',
         '</div>',
