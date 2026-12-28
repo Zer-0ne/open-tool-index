@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 32,
+  "count": 33,
   "entries": [
     {
       "id": "langgraph",
@@ -66,6 +66,28 @@
       "license": "check-repository",
       "checked": "2026-12-28",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "eventtia-mcp",
+      "name": "Eventtia MCP",
+      "category": "MCP & Agent Tools",
+      "url": "https://www.eventtia.com/mcp-server/",
+      "source": "https://github.com/Eventtia/connect-mcp-server",
+      "summary": "Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from an AI assistant.",
+      "tags": [
+        "mcp",
+        "events",
+        "attendees",
+        "registration"
+      ],
+      "interfaces": [
+        "mcp"
+      ],
+      "kind": "hosted-product",
+      "pricing": "check-provider",
+      "license": "not-assessed",
+      "checked": "2026-12-28",
+      "verification": "official-product-site"
     },
     {
       "id": "github-mcp-server",

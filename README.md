@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**32 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-28
+**33 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-28
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -25,7 +25,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | Category | Listings | Find useful tools for |
 | :--- | ---: | :--- |
 | [AI & Agents](#ai--agents) | 3 | Local models, RAG and agent workflows |
-| [MCP & Agent Tools](#mcp--agent-tools) | 3 | MCP servers and protocol discovery |
+| [MCP & Agent Tools](#mcp--agent-tools) | 4 | MCP servers and protocol discovery |
 | [Developer Tools](#developer-tools) | 4 | API clients, editors and developer environments |
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
 | [Data & Infrastructure](#data--infrastructure) | 3 | Search engines, vectors and caches |
@@ -48,6 +48,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 
 ## MCP & Agent Tools
 
+- [Eventtia MCP](https://www.eventtia.com/mcp-server/) — Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from an AI assistant. **mcp**
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) — Expose GitHub repositories, issues and pull requests to MCP clients. **mcp, self-hosted**
 - [MCP Registry](https://github.com/modelcontextprotocol/registry) — Discover and publish Model Context Protocol server metadata. **api, self-hosted**
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) — Give MCP clients browser automation through Playwright. **mcp**
