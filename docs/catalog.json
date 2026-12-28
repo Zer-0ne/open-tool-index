@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 34,
+  "count": 35,
   "entries": [
     {
       "id": "langgraph",
@@ -110,6 +110,31 @@
       "license": "check-repository",
       "checked": "2026-12-28",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "grades-com-reviews-mcp",
+      "name": "Grades.com Reviews MCP",
+      "category": "MCP & Agent Tools",
+      "url": "https://www.grades.com/product/reviews-mcp",
+      "source": "https://github.com/smart-sites/grades-reviews-mcp",
+      "summary": "Read and search a business's Google and other online reviews, draft replies the owner approves and send review requests from an AI assistant.",
+      "tags": [
+        "mcp",
+        "reviews",
+        "review-management",
+        "google-reviews",
+        "reputation"
+      ],
+      "interfaces": [
+        "mcp",
+        "web",
+        "api"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Paid plans from $29 per location a month, 14-day free trial",
+      "license": "not-assessed",
+      "checked": "2026-12-28",
+      "verification": "official-product-site"
     },
     {
       "id": "health-vietnam",
