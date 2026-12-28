@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 33,
+  "count": 34,
   "entries": [
     {
       "id": "langgraph",
@@ -110,6 +110,30 @@
       "license": "check-repository",
       "checked": "2026-12-28",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "health-vietnam",
+      "name": "Health Vietnam",
+      "category": "MCP & Agent Tools",
+      "url": "https://healthvietnam.com/en/mcp",
+      "source": "https://github.com/healthvietnam/healthvietnam.com",
+      "summary": "Zero-auth read-only Remote MCP server and browser-private clinical suite with 60 calculators, 52 health quizzes, and 134,700+ Vietnam medical facilities.",
+      "tags": [
+        "mcp",
+        "health",
+        "clinical-calculators",
+        "vietnam"
+      ],
+      "interfaces": [
+        "mcp",
+        "web",
+        "api"
+      ],
+      "kind": "hosted-product",
+      "pricing": "check-provider",
+      "license": "not-assessed",
+      "checked": "2026-12-28",
+      "verification": "official-product-site"
     },
     {
       "id": "mcp-registry",
