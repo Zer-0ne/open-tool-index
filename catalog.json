@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 34,
+  "count": 35,
   "entries": [
     {
       "id": "langgraph",
@@ -242,6 +242,29 @@
       "license": "check-repository",
       "checked": "2026-12-28",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "outrun",
+      "name": "Outrun",
+      "category": "Developer Tools",
+      "url": "https://outrun.to",
+      "source": "https://outrun.to",
+      "summary": "Prepaid OpenAI-compatible AI API with one key for 100+ text, image, video and speech models.",
+      "tags": [
+        "ai api",
+        "openai compatible",
+        "prepaid",
+        "developer tools"
+      ],
+      "interfaces": [
+        "api",
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Prepaid, from $5; published per-model prices",
+      "license": "not-assessed",
+      "checked": "2026-12-28",
+      "verification": "official-product-site"
     },
     {
       "id": "zed",
