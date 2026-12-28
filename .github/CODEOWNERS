@@ -1,0 +1,14 @@
+# Default owner for everything in the repository.
+* @Zer-0ne
+
+# Listings (entries/*.json) and their generated views can be reviewed by any
+# maintainer; infrastructure paths change how those views are produced and
+# need the owner's explicit review.
+/scripts/ @Zer-0ne
+/automation/ @Zer-0ne
+/tests/ @Zer-0ne
+/templates/ @Zer-0ne
+/.github/ @Zer-0ne
+/web/ @Zer-0ne
+/web/package.json @Zer-0ne
+/web/package-lock.json @Zer-0ne
