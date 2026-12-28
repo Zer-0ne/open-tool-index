@@ -50,7 +50,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 
 - [Eventtia MCP](https://www.eventtia.com/mcp-server/) — Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from an AI assistant. **mcp**
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) — Expose GitHub repositories, issues and pull requests to MCP clients. **mcp, self-hosted**
-- [Health Vietnam](https://healthvietnam.com/en/mcp) — Zero-auth read-only Remote MCP server and browser-private clinical suite with 60 calculators, 52 health quizzes, and 134,700+ Vietnam medical facilities. **mcp, web, api**
+- [Health Vietnam](https://healthvietnam.com/en/ai-agent) — Zero-auth read-only Remote MCP server and browser-private clinical calculator, health quiz, and Vietnam facility directory suite. **mcp, web, api**
 - [MCP Registry](https://github.com/modelcontextprotocol/registry) — Discover and publish Model Context Protocol server metadata. **api, self-hosted**
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) — Give MCP clients browser automation through Playwright. **mcp**
 
