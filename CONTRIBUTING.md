@@ -2,7 +2,7 @@
 A working public project of any size is welcome: open-source software, indie startups, free or paid SaaS, browser utilities, APIs, CLI apps, desktop/mobile apps and MCP servers. No fee, backlink, star, or review purchase is required. No affiliation is implied.
 
 1. Search [catalog.json](catalog.json) for the tool and canonical URL.
-2. Fork this repo and add one new file to `entries/<slug>.json`. Copy an existing file for the schema. Use a stable lowercase hyphenated ID, official HTTPS link, factual one-sentence summary, category, useful tags, interfaces, and an official source link. Mark pricing/licensing uncertain when not verified. Record the actual check date; do not pretend a product is reviewed or tested.
+2. Fork this repo and add one new file to `entries/<slug>.json`. Copy an existing file, and see [entry fields](docs/entry-fields.md) for what each field accepts. Use a stable lowercase hyphenated ID, official HTTPS link, factual one-sentence summary, category, useful tags, interfaces, and an official source link. Mark pricing/licensing uncertain when not verified. Record the actual check date; do not pretend a product is reviewed or tested.
 3. Run `python3 scripts/build.py` and `python3 scripts/build.py --check`. Commit the entry and generated files. The generator owns docs/category/*.md and docs/category/*.html; it removes category views when no entries remain. Never edit derived outputs directly. Open a pull request with the product name and an official source. Disclose if you own/work for the product.
 4. If you cannot use Git, open the "Suggest a tool" issue. Maintainers can create a PR from the same data.
 
