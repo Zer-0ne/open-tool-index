@@ -1,6 +1,6 @@
 # SEO / AEO / GEO release checklist
 
-Audit scope: Next.js static export of the private Open Tool Index repository, not a live website. Date: 28 December 2026. No ranking, indexation, citation or rich-result guarantee. Mark live gates only after explicit public approval and real deployment.
+Audit scope: Next.js static export deployed at https://zer-0ne.github.io/open-tool-index/ from public repository `main` (commit `5330c1d7`). Date: 28 December 2026. No ranking, indexation, citation or rich-result guarantee. Live checks below were executed against the public origin; Search Console and observed indexing remain unverified.
 
 ## Primary guidance
 
@@ -25,9 +25,9 @@ Audit scope: Next.js static export of the private Open Tool Index repository, no
 | Open Graph & share metadata | PASS/PARTIAL | Next metadata has site/title/description; no claim that platform previews work until public deployment. No fabricated social images. |
 | Structured data, evidence-safe | PASS locally | 43 valid JSON-LD WebSite/BreadcrumbList blocks. Visible navigation matches schema; malicious closing-script string tested and safely escaped. No invented aggregate ratings/offers. |
 | Page weight and progressive loading | PASS/PARTIAL | Changed home global search to fetch the official local catalog on demand instead of serializing all records. No remote fonts or analytics. Static CDN-ready export; Core Web Vitals and real network latency still require deployed measurement. |
-| HTTPS, HTTP 200, canonical redirect, indexability | BLOCKED | Private; no public Pages deployment or Search Console verification. Verify final origin and fetch responses upon launch. |
-| robots.txt and crawler directives | PARTIAL | Export Next pages emit index/follow. Project sites are at a subpath; root-origin robots.txt is controlled by account site, and a subpath file cannot replace it. Check actual host robots policy after publish. |
-| Sitemap submission / Google Search Console | BLOCKED | Submit only real deployed sitemap to verified site property. No current indexing claim. |
+| HTTPS, HTTP 200, canonical redirect, indexability | PASS (technical live checks); PARTIAL (indexing) | Live: HTTP/2 200 with HSTS `max-age=31556952`; 55/55 sitemap routes returned 200 with canonical matching the sitemap URL, one H1, unique titles/descriptions and `lang=en`; security meta verified. Actual search-engine indexing is not verified and no indexing claim is made. |
+| robots.txt and crawler directives | PARTIAL (host limitation) | Export pages emit index/follow. Live checks: `https://zer-0ne.github.io/robots.txt` returns 404 and the subpath `/open-tool-index/robots.txt` returns 404. Project pages cannot own the origin-root robots.txt without a user-site repo; a 404 at origin publishes no robots rules, so crawlers are not blocked by robots.txt. |
+| Sitemap submission / Google Search Console | BLOCKED | Live sitemap validated (55 unique canonical URLs, all 200) but **not submitted**: no Google Search Console ownership/credentials and no verification meta/file in this environment. Owner must verify the URL-prefix property and submit `https://zer-0ne.github.io/open-tool-index/sitemap.xml`. No indexing claim. |
 
 ## Answer / generative engine checklist
 
@@ -40,9 +40,9 @@ Audit scope: Next.js static export of the private Open Tool Index repository, no
 | Agent discovery index | PASS locally | llms.txt links structured catalog, ranking metadata, categories and trust docs. Not an official search indexing protocol or promise of inclusion. |
 | Original vs third-party content | PASS/PARTIAL | Static original summaries provide factual discovery info. README preview dynamically fetches public source only, clearly attributed, bounded and sanitized; not indexed as our own copied text. Maintainers still review source quality and license. |
 | Trust, attribution and privacy | PASS locally | Real sources/date, editorial standards, legal and security notices and license scope, no fake reviews, no hidden rank signals. |
-| Accessibility to crawling/agents | PARTIAL | Semantic links and headings, no required login after public release. Confirm live robots and content discovery after public release. |
-| AI citations and answer coverage | BLOCKED | Site is private; no observed AI citation/visibility data. After launch, record reproducible tests of 20 high-intent questions, engine, date, actual cited URL and outcome. Never claim a generated ranking as a measured signal. |
-| Ongoing accuracy | READY, NOT ACTIVE | Deployment template refreshes GitHub counts on main merge and daily; contributions trigger rebuild. No auto-deploy runs until workflow permission and public approval. |
+| Accessibility to crawling/agents | PARTIAL | Semantic links and headings; no required login; live robots checked (origin-root and subpath both 404, no robots block). Content discovery/indexing by search engines is unverified. |
+| AI citations and answer coverage | UNVERIFIED | Live site; no observed AI citation/visibility data (site-scoped web search returned no results at audit time). Record reproducible tests of 20 high-intent questions, engine, date, actual cited URL and outcome. Never claim a generated ranking as a measured signal. |
+| Ongoing accuracy | ACTIVE | Main-push and daily 03:17 UTC Pages workflow refreshes public GitHub counts and rebuilds; production snapshot `2026-12-28T09:23:52Z` (29 ok, 0 stale, 0 unavailable). Contributions trigger validation and rebuild. |
 
 ## Execution
 ```sh
@@ -50,5 +50,6 @@ python3 scripts/build.py --check
 cd web && npm run build && cd ..
 python3 scripts/verify_web_export.py
 python3 scripts/audit_web_seo.py
+python3 scripts/audit_security_export.py
 ```
-Actual export audit: **55 canonical pages / 55 distinct titles / 55 distinct descriptions / 43 valid structured-data blocks**, 32 tool details, all local URLs and asset targets present. Any violation of these automated rules fails the CI/pre-deployment gate. Website remains private; indexability, search performance, rich results, AI citation frequency and public crawl tests are not run.
+Actual export audit: **55 canonical pages / 55 distinct titles / 55 distinct descriptions / 43 valid structured-data blocks**, 32 tool details, all local URLs and asset targets present. Any violation of these automated rules fails the CI/pre-deployment gate. Live audit (28 December 2026, commit `5330c1d7`): 55/55 sitemap routes HTTP 200 with canonical/title/description/H1 matches, 19 local script/style assets plus catalog/metadata/llms/sitemap/.nojekyll all 200, 43 live JSON-LD blocks, HSTS present, security meta verified. Search Console submission is blocked on owner Google verification; actual indexing, search performance, rich results and AI citation frequency are unverified and not claimed.
