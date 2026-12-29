@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 40,
+  "count": 41,
   "entries": [
     {
       "id": "langgraph",
@@ -312,6 +312,29 @@
       "pricing": "Prepaid, from $5; published per-model prices",
       "license": "not-assessed",
       "checked": "2026-12-28",
+      "verification": "official-product-site"
+    },
+    {
+      "id": "vooqi-api",
+      "name": "Vooqi API (伍六七API)",
+      "category": "Developer Tools",
+      "url": "https://vooqi.xyz/",
+      "source": "https://vooqi.xyz/docs/",
+      "summary": "Paid, independently operated gateway for accessing multiple AI model APIs.",
+      "tags": [
+        "ai api",
+        "api gateway",
+        "multi-model",
+        "developer tools"
+      ],
+      "interfaces": [
+        "api",
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Paid, prepaid usage billing",
+      "license": "not-assessed",
+      "checked": "2026-12-29",
       "verification": "official-product-site"
     },
     {
