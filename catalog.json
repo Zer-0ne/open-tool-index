@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 45,
+  "count": 46,
   "entries": [
     {
       "id": "langgraph",
@@ -235,6 +235,32 @@
       "license": "MIT",
       "checked": "2026-12-29",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "martllm",
+      "name": "MartLLM",
+      "category": "MCP & Agent Tools",
+      "url": "https://martllm.com/docs/mcp",
+      "source": "https://martllm.com/docs/mcp",
+      "summary": "Remote MCP server that makes videos, pictures, music and speech from one prepaid balance, plus a keyless endpoint that lists models and prices a request first.",
+      "tags": [
+        "mcp",
+        "video-generation",
+        "image-generation",
+        "music-generation",
+        "text-to-speech",
+        "model-api"
+      ],
+      "interfaces": [
+        "mcp",
+        "api",
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Pay per request from prepaid credit",
+      "license": "not-assessed",
+      "checked": "2026-12-29",
+      "verification": "official-product-site"
     },
     {
       "id": "mcp-registry",
