@@ -1,5 +1,6 @@
 # MCP & Agent Tools
 
+- [Adspy](https://www.adspy.sh/) — Research a brand's public Meta and Google ads and organic TikTok, YouTube and Instagram posts from Claude, Claude Code or Codex through a hosted MCP server. Tags: mcp, ad-research, advertising, competitor-analysis, social-media. Source: https://www.adspy.sh/connect
 - [Eventtia MCP](https://www.eventtia.com/mcp-server/) — Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from an AI assistant. Tags: mcp, events, attendees, registration. Source: https://github.com/Eventtia/connect-mcp-server
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) — Expose GitHub repositories, issues and pull requests to MCP clients. Tags: mcp, github, source control. Source: https://github.com/github/github-mcp-server
 - [Grades.com Reviews MCP](https://www.grades.com/product/reviews-mcp) — Read and search a business's Google and other online reviews, draft replies the owner approves and send review requests from an AI assistant. Tags: mcp, reviews, review-management, google-reviews, reputation. Source: https://github.com/smart-sites/grades-reviews-mcp

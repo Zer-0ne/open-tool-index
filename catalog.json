@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 43,
+  "count": 44,
   "entries": [
     {
       "id": "langgraph",
@@ -66,6 +66,30 @@
       "license": "check-repository",
       "checked": "2026-12-28",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "adspy",
+      "name": "Adspy",
+      "category": "MCP & Agent Tools",
+      "url": "https://www.adspy.sh/",
+      "source": "https://www.adspy.sh/connect",
+      "summary": "Research a brand's public Meta and Google ads and organic TikTok, YouTube and Instagram posts from Claude, Claude Code or Codex through a hosted MCP server.",
+      "tags": [
+        "mcp",
+        "ad-research",
+        "advertising",
+        "competitor-analysis",
+        "social-media"
+      ],
+      "interfaces": [
+        "mcp",
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Paid from $19/month after a 3-day trial that requires a card",
+      "license": "not-assessed",
+      "checked": "2026-12-29",
+      "verification": "official-product-site"
     },
     {
       "id": "eventtia-mcp",
