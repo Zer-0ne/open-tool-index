@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 46,
+  "count": 47,
   "entries": [
     {
       "id": "langgraph",
@@ -210,6 +210,29 @@
       "pricing": "check-provider",
       "license": "not-assessed",
       "checked": "2026-12-28",
+      "verification": "official-product-site"
+    },
+    {
+      "id": "improvado-mcp",
+      "name": "Improvado MCP",
+      "category": "MCP & Agent Tools",
+      "url": "https://improvado.io/docs-section-topic/improvado-mcp",
+      "source": "https://improvado.io/docs-section-topic/improvado-mcp",
+      "summary": "Hosted MCP server that lets AI agents query connected advertising, CRM and analytics data in an Improvado workspace.",
+      "tags": [
+        "mcp",
+        "marketing-analytics",
+        "advertising",
+        "crm",
+        "analytics"
+      ],
+      "interfaces": [
+        "mcp"
+      ],
+      "kind": "hosted-product",
+      "pricing": "MCP Only $100/mo; Starter from $20,000/yr",
+      "license": "not-assessed",
+      "checked": "2026-12-29",
       "verification": "official-product-site"
     },
     {
