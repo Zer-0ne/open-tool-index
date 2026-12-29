@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 42,
+  "count": 43,
   "entries": [
     {
       "id": "langgraph",
@@ -159,6 +159,30 @@
       "license": "not-assessed",
       "checked": "2026-12-28",
       "verification": "official-product-site"
+    },
+    {
+      "id": "keenable-mcp",
+      "name": "Keenable MCP",
+      "category": "MCP & Agent Tools",
+      "url": "https://github.com/keenableai/keenable-mcp",
+      "source": "https://github.com/keenableai/keenable-mcp",
+      "summary": "Live web search and page fetch as clean Markdown for MCP clients, through a stdio bridge to the hosted Keenable MCP server.",
+      "tags": [
+        "mcp",
+        "web search",
+        "page fetch",
+        "markdown",
+        "ai agents"
+      ],
+      "interfaces": [
+        "mcp",
+        "api"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "MIT",
+      "checked": "2026-12-29",
+      "verification": "public-nonarchived-repository"
     },
     {
       "id": "mcp-registry",

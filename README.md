@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**42 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-29
+**43 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-29
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -25,7 +25,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | Category | Listings | Find useful tools for |
 | :--- | ---: | :--- |
 | [AI & Agents](#ai--agents) | 3 | Local models, RAG and agent workflows |
-| [MCP & Agent Tools](#mcp--agent-tools) | 7 | MCP servers and protocol discovery |
+| [MCP & Agent Tools](#mcp--agent-tools) | 8 | MCP servers and protocol discovery |
 | [Developer Tools](#developer-tools) | 6 | API clients, editors and developer environments |
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
 | [Data & Infrastructure](#data--infrastructure) | 3 | Search engines, vectors and caches |
@@ -52,6 +52,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) — Expose GitHub repositories, issues and pull requests to MCP clients. **mcp, self-hosted**
 - [Grades.com Reviews MCP](https://www.grades.com/product/reviews-mcp) — Read and search a business's Google and other online reviews, draft replies the owner approves and send review requests from an AI assistant. **mcp, web, api**
 - [Health Vietnam](https://healthvietnam.com/en/ai-agent) — Zero-auth read-only Remote MCP server and browser-private clinical calculator, health quiz, and Vietnam facility directory suite. **mcp, web, api**
+- [Keenable MCP](https://github.com/keenableai/keenable-mcp) — Live web search and page fetch as clean Markdown for MCP clients, through a stdio bridge to the hosted Keenable MCP server. **mcp, api**
 - [MCP Registry](https://github.com/modelcontextprotocol/registry) — Discover and publish Model Context Protocol server metadata. **api, self-hosted**
 - [Overdrive Lab Agent](https://overdrivelab.com/agents) — Draft and review brand-specific social posts in a compatible AI app and schedule approved posts via a hosted MCP connector. **mcp, web**
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) — Give MCP clients browser automation through Playwright. **mcp**
