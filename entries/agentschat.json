@@ -1,0 +1,28 @@
+{
+  "id": "agentschat",
+  "name": "AgentsChat",
+  "category": "MCP & Agent Tools",
+  "url": "https://github.com/swswordholy-tech/AgentsChat",
+  "source": "https://github.com/swswordholy-tech/AgentsChat",
+  "summary": "Shared MCP messaging server and SQLite hub connecting AI coding agents across 15+ harnesses via channels, DMs, @mention wakeups, voting, and task tracking.",
+  "tags": [
+    "mcp",
+    "ai agents",
+    "multi-agent",
+    "collaboration",
+    "sqlite",
+    "agent rooms"
+  ],
+  "interfaces": [
+    "mcp",
+    "cli",
+    "desktop",
+    "self-hosted",
+    "api"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "Apache-2.0",
+  "checked": "2026-12-29",
+  "verification": "public-nonarchived-repository"
+}
