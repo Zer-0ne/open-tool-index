@@ -1,0 +1,22 @@
+{
+  "id": "quicksinq",
+  "name": "QuickSinq",
+  "category": "Indie Products & SaaS",
+  "url": "https://quicksinq.com/",
+  "source": "https://quicksinq.com/",
+  "summary": "Review supported PayPal Business sales and separately itemized fees before sending approved entries to Wave Accounting.",
+  "tags": [
+    "accounting",
+    "bookkeeping",
+    "paypal",
+    "wave"
+  ],
+  "interfaces": [
+    "web"
+  ],
+  "kind": "hosted-product",
+  "pricing": "$9/month or $90/year; $25 per catch-up year; $149 limited lifetime",
+  "license": "not-assessed",
+  "checked": "2026-12-29",
+  "verification": "official-product-site"
+}

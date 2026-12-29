@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**34 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-28
+**35 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-29
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -32,7 +32,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [Privacy & Security](#privacy--security) | 3 | Identity, password vaults and security scanning |
 | [Productivity & Collaboration](#productivity--collaboration) | 3 | Notes, diagrams and teamwork |
 | [Documents & Files](#documents--files) | 2 | PDF utilities and document management |
-| [Indie Products & SaaS](#indie-products--saas) | 4 | CRM, surveys and analytics |
+| [Indie Products & SaaS](#indie-products--saas) | 5 | CRM, surveys and analytics |
 | [Design & Media](#design--media) | 4 | Product design, graphics and media editing |
 
 ### Browse all tools
@@ -94,6 +94,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 
 - [Formbricks](https://github.com/formbricks/formbricks) — Run surveys and gather user feedback. **web, self-hosted**
 - [Plausible Community Edition](https://github.com/plausible/analytics) — Collect website analytics with a privacy-oriented approach. **web, self-hosted**
+- [QuickSinq](https://quicksinq.com/) — Review supported PayPal Business sales and separately itemized fees before sending approved entries to Wave Accounting. **web**
 - [Tally](https://tally.so/) — Create forms and surveys with a document-style editor. **web**
 - [Twenty](https://github.com/twentyhq/twenty) — Manage customer relationships and sales data. **web, self-hosted**
 
