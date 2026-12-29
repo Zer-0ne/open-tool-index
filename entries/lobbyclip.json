@@ -1,0 +1,21 @@
+{
+  "id": "lobbyclip",
+  "name": "LobbyClip",
+  "category": "Design & Media",
+  "url": "https://www.lobbyclip.com/",
+  "source": "https://www.lobbyclip.com/",
+  "summary": "Combines two photos of friends, couples or pets into hotel-lobby duo videos, with free layout previews and paid MP4 generation.",
+  "tags": [
+    "photo-to-video",
+    "two-photo",
+    "creative video"
+  ],
+  "interfaces": [
+    "web"
+  ],
+  "kind": "hosted-product",
+  "pricing": "Paid MP4 generation; free photo-layout previews",
+  "license": "not-assessed",
+  "checked": "2026-12-29",
+  "verification": "official-product-site"
+}

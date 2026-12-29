@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**41 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-29
+**42 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-29
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -33,7 +33,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [Productivity & Collaboration](#productivity--collaboration) | 4 | Notes, diagrams and teamwork |
 | [Documents & Files](#documents--files) | 3 | PDF utilities and document management |
 | [Indie Products & SaaS](#indie-products--saas) | 5 | CRM, surveys and analytics |
-| [Design & Media](#design--media) | 4 | Product design, graphics and media editing |
+| [Design & Media](#design--media) | 5 | Product design, graphics and media editing |
 
 ### Browse all tools
 
@@ -107,6 +107,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 ## Design & Media
 
 - [Figma](https://www.figma.com/) — Design interfaces and collaborate on prototypes with teammates. **web, desktop**
+- [LobbyClip](https://www.lobbyclip.com/) — Combines two photos of friends, couples or pets into hotel-lobby duo videos, with free layout previews and paid MP4 generation. **web**
 - [LosslessCut](https://github.com/mifi/lossless-cut) — Trim and rearrange media without unnecessary re-encoding. **desktop**
 - [Penpot](https://github.com/penpot/penpot) — Design interfaces and prototypes in a collaborative workspace. **web, self-hosted**
 - [Photopea](https://www.photopea.com/) — Edit photos and layered graphics directly in a web browser. **web**
