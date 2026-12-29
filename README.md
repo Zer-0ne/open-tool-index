@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**45 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-29
+**46 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-29
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -28,7 +28,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [MCP & Agent Tools](#mcp--agent-tools) | 10 | MCP servers and protocol discovery |
 | [Developer Tools](#developer-tools) | 6 | API clients, editors and developer environments |
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
-| [Data & Infrastructure](#data--infrastructure) | 3 | Search engines, vectors and caches |
+| [Data & Infrastructure](#data--infrastructure) | 4 | Search engines, vectors and caches |
 | [Privacy & Security](#privacy--security) | 3 | Identity, password vaults and security scanning |
 | [Productivity & Collaboration](#productivity--collaboration) | 4 | Notes, diagrams and teamwork |
 | [Documents & Files](#documents--files) | 3 | PDF utilities and document management |
@@ -76,6 +76,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 
 ## Data & Infrastructure
 
+- [Korea Public Events](https://maldives7700-commits.github.io/) — Daily-updated list and keyless JSON API of Korean public institution giveaway events with deadlines, official links and guides. **web, api**
 - [Meilisearch](https://github.com/meilisearch/meilisearch) — Add fast full-text search to applications. **api, self-hosted**
 - [Qdrant](https://github.com/qdrant/qdrant) — Store vectors and run similarity searches. **api, self-hosted**
 - [Valkey](https://github.com/valkey-io/valkey) — Use an in-memory data store for caches and data structures. **api, self-hosted**

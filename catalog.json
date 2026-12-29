@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 45,
+  "count": 46,
   "entries": [
     {
       "id": "langgraph",
@@ -499,6 +499,31 @@
       "license": "check-repository",
       "checked": "2026-12-28",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "korea-public-events",
+      "name": "Korea Public Events",
+      "category": "Data & Infrastructure",
+      "url": "https://maldives7700-commits.github.io/",
+      "source": "https://maldives7700-commits.github.io/about.html",
+      "summary": "Daily-updated list and keyless JSON API of Korean public institution giveaway events with deadlines, official links and guides.",
+      "tags": [
+        "events",
+        "korea",
+        "public-data",
+        "openapi",
+        "llms-txt",
+        "giveaways"
+      ],
+      "interfaces": [
+        "web",
+        "api"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Free; no API key or account",
+      "license": "not-assessed",
+      "checked": "2026-12-29",
+      "verification": "official-product-site"
     },
     {
       "id": "meilisearch",
