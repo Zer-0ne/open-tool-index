@@ -1,0 +1,23 @@
+{
+  "id": "overdrive-lab-agent",
+  "name": "Overdrive Lab Agent",
+  "category": "MCP & Agent Tools",
+  "url": "https://overdrivelab.com/agents",
+  "source": "https://overdrivelab.com/agents",
+  "summary": "Draft and review brand-specific social posts in a compatible AI app and schedule approved posts via a hosted MCP connector.",
+  "tags": [
+    "mcp",
+    "social-media",
+    "scheduling",
+    "content"
+  ],
+  "interfaces": [
+    "mcp",
+    "web"
+  ],
+  "kind": "hosted-product",
+  "pricing": "$24.99/month per brand after a seven-day trial that requires a card",
+  "license": "not-assessed",
+  "checked": "2026-12-29",
+  "verification": "official-product-site"
+}
