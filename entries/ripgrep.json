@@ -1,0 +1,21 @@
+{
+  "id": "ripgrep",
+  "name": "ripgrep",
+  "category": "Developer Tools",
+  "url": "https://github.com/BurntSushi/ripgrep",
+  "source": "https://github.com/BurntSushi/ripgrep",
+  "summary": "Search directories recursively for a regex pattern from the command line.",
+  "tags": [
+    "search",
+    "regex",
+    "command line"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "Unlicense OR MIT",
+  "checked": "2026-12-29",
+  "verification": "public-nonarchived-repository"
+}
