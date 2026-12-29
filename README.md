@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**34 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-28
+**35 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-29
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -30,7 +30,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
 | [Data & Infrastructure](#data--infrastructure) | 3 | Search engines, vectors and caches |
 | [Privacy & Security](#privacy--security) | 3 | Identity, password vaults and security scanning |
-| [Productivity & Collaboration](#productivity--collaboration) | 3 | Notes, diagrams and teamwork |
+| [Productivity & Collaboration](#productivity--collaboration) | 4 | Notes, diagrams and teamwork |
 | [Documents & Files](#documents--files) | 2 | PDF utilities and document management |
 | [Indie Products & SaaS](#indie-products--saas) | 4 | CRM, surveys and analytics |
 | [Design & Media](#design--media) | 4 | Product design, graphics and media editing |
@@ -84,6 +84,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 - [AFFiNE](https://github.com/toeverything/AFFiNE) — Combine documents, whiteboards and collaborative planning. **web, desktop, self-hosted**
 - [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) — Organize documents, tasks and projects in a workspace. **web, desktop, mobile, self-hosted**
 - [Excalidraw](https://github.com/excalidraw/excalidraw) — Draw diagrams and collaborative whiteboard sketches. **web, sdk**
+- [Take Dictation](https://takedictation.com/) — Dictate English at the cursor with on-device recognition and cleanup on Apple silicon Macs running macOS 26 or later. **desktop**
 
 ## Documents & Files
 
