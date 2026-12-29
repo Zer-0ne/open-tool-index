@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 47,
+  "count": 48,
   "entries": [
     {
       "id": "langgraph",
@@ -393,6 +393,27 @@
       "pricing": "check-provider",
       "license": "check-repository",
       "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "jq",
+      "name": "jq",
+      "category": "Developer Tools",
+      "url": "https://github.com/jqlang/jq",
+      "source": "https://github.com/jqlang/jq",
+      "summary": "Filter and transform JSON data from the command line.",
+      "tags": [
+        "json",
+        "command line",
+        "data processing"
+      ],
+      "interfaces": [
+        "cli"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "MIT",
+      "checked": "2026-12-29",
       "verification": "public-nonarchived-repository"
     },
     {
