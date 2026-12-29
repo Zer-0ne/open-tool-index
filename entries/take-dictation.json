@@ -1,0 +1,22 @@
+{
+  "id": "take-dictation",
+  "name": "Take Dictation",
+  "category": "Productivity & Collaboration",
+  "url": "https://takedictation.com/",
+  "source": "https://takedictation.com/pricing",
+  "summary": "Dictate English at the cursor with on-device recognition and cleanup on Apple silicon Macs running macOS 26 or later.",
+  "tags": [
+    "dictation",
+    "speech-to-text",
+    "macos",
+    "accessibility"
+  ],
+  "interfaces": [
+    "desktop"
+  ],
+  "kind": "other",
+  "pricing": "$9/month; lifetime $29 through Dec 31, $39 Jan 1, $49 Feb 1",
+  "license": "not-assessed",
+  "checked": "2026-12-29",
+  "verification": "official-product-site"
+}
