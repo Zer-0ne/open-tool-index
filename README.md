@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**34 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-28
+**35 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-29
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -31,7 +31,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [Data & Infrastructure](#data--infrastructure) | 3 | Search engines, vectors and caches |
 | [Privacy & Security](#privacy--security) | 3 | Identity, password vaults and security scanning |
 | [Productivity & Collaboration](#productivity--collaboration) | 3 | Notes, diagrams and teamwork |
-| [Documents & Files](#documents--files) | 2 | PDF utilities and document management |
+| [Documents & Files](#documents--files) | 3 | PDF utilities and document management |
 | [Indie Products & SaaS](#indie-products--saas) | 4 | CRM, surveys and analytics |
 | [Design & Media](#design--media) | 4 | Product design, graphics and media editing |
 
@@ -87,6 +87,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 
 ## Documents & Files
 
+- [AI Health Export](https://aihealthexport.com/) — Create Apple Health CSV exports on iPhone and iPad, with a seven-day basic export and optional AI Health Chat. **mobile**
 - [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) — Organize and search digitized documents. **web, self-hosted**
 - [Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF) — Work with PDF files using a self-hosted toolkit. **web, self-hosted**
 

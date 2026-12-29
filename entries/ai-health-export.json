@@ -1,0 +1,23 @@
+{
+  "id": "ai-health-export",
+  "name": "AI Health Export",
+  "category": "Documents & Files",
+  "url": "https://aihealthexport.com/",
+  "source": "https://apps.apple.com/us/app/ai-health-export/id6754156359",
+  "summary": "Create Apple Health CSV exports on iPhone and iPad, with a seven-day basic export and optional AI Health Chat.",
+  "tags": [
+    "apple-health",
+    "csv",
+    "ios",
+    "ipad",
+    "data-export"
+  ],
+  "interfaces": [
+    "mobile"
+  ],
+  "kind": "other",
+  "pricing": "Free Basic; $14.99 lifetime export; optional Chat $14.99/mo or $149.99/yr",
+  "license": "not-assessed",
+  "checked": "2026-12-29",
+  "verification": "official-product-site"
+}
