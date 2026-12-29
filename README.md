@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**35 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-29
+**38 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-29
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -25,14 +25,14 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | Category | Listings | Find useful tools for |
 | :--- | ---: | :--- |
 | [AI & Agents](#ai--agents) | 3 | Local models, RAG and agent workflows |
-| [MCP & Agent Tools](#mcp--agent-tools) | 5 | MCP servers and protocol discovery |
-| [Developer Tools](#developer-tools) | 4 | API clients, editors and developer environments |
+| [MCP & Agent Tools](#mcp--agent-tools) | 6 | MCP servers and protocol discovery |
+| [Developer Tools](#developer-tools) | 5 | API clients, editors and developer environments |
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
 | [Data & Infrastructure](#data--infrastructure) | 3 | Search engines, vectors and caches |
 | [Privacy & Security](#privacy--security) | 3 | Identity, password vaults and security scanning |
 | [Productivity & Collaboration](#productivity--collaboration) | 4 | Notes, diagrams and teamwork |
 | [Documents & Files](#documents--files) | 2 | PDF utilities and document management |
-| [Indie Products & SaaS](#indie-products--saas) | 4 | CRM, surveys and analytics |
+| [Indie Products & SaaS](#indie-products--saas) | 5 | CRM, surveys and analytics |
 | [Design & Media](#design--media) | 4 | Product design, graphics and media editing |
 
 ### Browse all tools
@@ -50,6 +50,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 
 - [Eventtia MCP](https://www.eventtia.com/mcp-server/) — Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from an AI assistant. **mcp**
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) — Expose GitHub repositories, issues and pull requests to MCP clients. **mcp, self-hosted**
+- [Grades.com Reviews MCP](https://www.grades.com/product/reviews-mcp) — Read and search a business's Google and other online reviews, draft replies the owner approves and send review requests from an AI assistant. **mcp, web, api**
 - [Health Vietnam](https://healthvietnam.com/en/ai-agent) — Zero-auth read-only Remote MCP server and browser-private clinical calculator, health quiz, and Vietnam facility directory suite. **mcp, web, api**
 - [MCP Registry](https://github.com/modelcontextprotocol/registry) — Discover and publish Model Context Protocol server metadata. **api, self-hosted**
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) — Give MCP clients browser automation through Playwright. **mcp**
@@ -59,6 +60,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 - [Bruno](https://github.com/usebruno/bruno) — Store and run API request collections in local files. **desktop, cli**
 - [Hoppscotch](https://github.com/hoppscotch/hoppscotch) — Explore and test HTTP APIs from a web interface. **web, self-hosted**
 - [mise](https://github.com/jdx/mise) — Manage language runtimes and developer task environments. **cli**
+- [Outrun](https://outrun.to) — Prepaid OpenAI-compatible AI API with one key for 100+ text, image, video and speech models. **api, web**
 - [Zed](https://github.com/zed-industries/zed) — Edit code in a collaborative native editor. **desktop**
 
 ## Self-hosting & DevOps
@@ -95,6 +97,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 
 - [Formbricks](https://github.com/formbricks/formbricks) — Run surveys and gather user feedback. **web, self-hosted**
 - [Plausible Community Edition](https://github.com/plausible/analytics) — Collect website analytics with a privacy-oriented approach. **web, self-hosted**
+- [QuickSinq](https://quicksinq.com/) — Review supported PayPal Business sales and separately itemized fees before sending approved entries to Wave Accounting. **web**
 - [Tally](https://tally.so/) — Create forms and surveys with a document-style editor. **web**
 - [Twenty](https://github.com/twentyhq/twenty) — Manage customer relationships and sales data. **web, self-hosted**
 

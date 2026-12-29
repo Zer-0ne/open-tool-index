@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 35,
+  "count": 38,
   "entries": [
     {
       "id": "langgraph",
@@ -110,6 +110,31 @@
       "license": "check-repository",
       "checked": "2026-12-28",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "grades-com-reviews-mcp",
+      "name": "Grades.com Reviews MCP",
+      "category": "MCP & Agent Tools",
+      "url": "https://www.grades.com/product/reviews-mcp",
+      "source": "https://github.com/smart-sites/grades-reviews-mcp",
+      "summary": "Read and search a business's Google and other online reviews, draft replies the owner approves and send review requests from an AI assistant.",
+      "tags": [
+        "mcp",
+        "reviews",
+        "review-management",
+        "google-reviews",
+        "reputation"
+      ],
+      "interfaces": [
+        "mcp",
+        "web",
+        "api"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Paid plans from $29 per location a month, 14-day free trial",
+      "license": "not-assessed",
+      "checked": "2026-12-28",
+      "verification": "official-product-site"
     },
     {
       "id": "health-vietnam",
@@ -242,6 +267,29 @@
       "license": "check-repository",
       "checked": "2026-12-28",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "outrun",
+      "name": "Outrun",
+      "category": "Developer Tools",
+      "url": "https://outrun.to",
+      "source": "https://outrun.to",
+      "summary": "Prepaid OpenAI-compatible AI API with one key for 100+ text, image, video and speech models.",
+      "tags": [
+        "ai api",
+        "openai compatible",
+        "prepaid",
+        "developer tools"
+      ],
+      "interfaces": [
+        "api",
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Prepaid, from $5; published per-model prices",
+      "license": "not-assessed",
+      "checked": "2026-12-28",
+      "verification": "official-product-site"
     },
     {
       "id": "zed",
@@ -638,6 +686,28 @@
       "license": "check-repository",
       "checked": "2026-12-28",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "quicksinq",
+      "name": "QuickSinq",
+      "category": "Indie Products & SaaS",
+      "url": "https://quicksinq.com/",
+      "source": "https://quicksinq.com/",
+      "summary": "Review supported PayPal Business sales and separately itemized fees before sending approved entries to Wave Accounting.",
+      "tags": [
+        "accounting",
+        "bookkeeping",
+        "paypal",
+        "wave"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "$9/month or $90/year; $25 per catch-up year; $149 limited lifetime",
+      "license": "not-assessed",
+      "checked": "2026-12-29",
+      "verification": "official-product-site"
     },
     {
       "id": "tally",
