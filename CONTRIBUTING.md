@@ -4,7 +4,7 @@ A working public project of any size is welcome: open-source software, indie sta
 1. Search [catalog.json](catalog.json) for the tool and canonical URL.
 2. Fork this repo and add one new file to `entries/<slug>.json`. Copy an existing file, and see [entry fields](docs/entry-fields.md) for what each field accepts. Use a stable lowercase hyphenated ID, official HTTPS link, factual one-sentence summary, category, useful tags, interfaces, and an official source link. Mark pricing/licensing uncertain when not verified. Record the actual check date; do not pretend a product is reviewed or tested.
 3. Run `python3 scripts/build.py` and `python3 scripts/build.py --check`. Commit the entry and generated files. The generator owns docs/category/*.md and docs/category/*.html; it removes category views when no entries remain. Never edit derived outputs directly. Open a pull request with the product name and an official source. Disclose if you own/work for the product.
-4. If you cannot use Git, open the "Suggest a tool" issue. Maintainers can create a PR from the same data.
+4. We do not open pull requests on someone's behalf. If you are unsure whether the tool fits, open the "Suggest a tool" issue first — then open the PR yourself (the GitHub web editor works, no local Git needed).
 
 ## Review gate
 - Direct official product URL or repository; no trackers, affiliate redirects, link farms, impersonation or duplicate products.
