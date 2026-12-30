@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 55,
+  "count": 56,
   "entries": [
     {
       "id": "langgraph",
@@ -142,6 +142,32 @@
       "license": "Apache-2.0",
       "checked": "2026-12-29",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "bulkpublish",
+      "name": "BulkPublish",
+      "category": "MCP & Agent Tools",
+      "url": "https://www.bulkpublish.com",
+      "source": "https://www.bulkpublish.com",
+      "summary": "Schedule and publish posts to 15 social networks, answer comments and messages, and read analytics from a web app, REST API or hosted MCP server.",
+      "tags": [
+        "social-media",
+        "scheduling",
+        "publishing",
+        "analytics",
+        "mcp"
+      ],
+      "interfaces": [
+        "web",
+        "api",
+        "sdk",
+        "mcp"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Free plan; paid plans from $13.99/month",
+      "license": "not-assessed",
+      "checked": "2026-12-30",
+      "verification": "official-product-site"
     },
     {
       "id": "eventtia-mcp",
