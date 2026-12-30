@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 48,
+  "count": 49,
   "entries": [
     {
       "id": "langgraph",
@@ -1072,6 +1072,29 @@
       "pricing": "check-provider",
       "license": "not-assessed",
       "checked": "2026-12-28",
+      "verification": "official-product-site"
+    },
+    {
+      "id": "eattheearth-guide",
+      "name": "Eat the Earth Guide",
+      "category": "Web Utilities",
+      "url": "https://www.eattheearthguide.fyi/",
+      "source": "https://www.eattheearthguide.fyi/",
+      "summary": "Independent English/Chinese companion for @jakey's Eat the Earth with a 15-utensil calorie calculator and 20-flavor browser-local checklist.",
+      "tags": [
+        "gaming",
+        "calorie-calculator",
+        "utensil-upgrades",
+        "flavor-checklist",
+        "bilingual"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Calculator and checklist free without signup",
+      "license": "not-assessed",
+      "checked": "2026-12-30",
       "verification": "official-product-site"
     }
   ]

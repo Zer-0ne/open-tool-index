@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**48 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-29
+**49 listings** &nbsp;·&nbsp; **11 categories** &nbsp;·&nbsp; Updated 2026-12-30
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -34,6 +34,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [Documents & Files](#documents--files) | 3 | PDF utilities and document management |
 | [Indie Products & SaaS](#indie-products--saas) | 5 | CRM, surveys and analytics |
 | [Design & Media](#design--media) | 5 | Product design, graphics and media editing |
+| [Web Utilities](#web-utilities) | 1 | Browser-based utilities |
 
 ### Browse all tools
 
@@ -117,6 +118,10 @@ Each tool links directly to its official source. Entries are alphabetical within
 - [LosslessCut](https://github.com/mifi/lossless-cut) — Trim and rearrange media without unnecessary re-encoding. **desktop**
 - [Penpot](https://github.com/penpot/penpot) — Design interfaces and prototypes in a collaborative workspace. **web, self-hosted**
 - [Photopea](https://www.photopea.com/) — Edit photos and layered graphics directly in a web browser. **web**
+
+## Web Utilities
+
+- [Eat the Earth Guide](https://www.eattheearthguide.fyi/) — Independent English/Chinese companion for @jakey's Eat the Earth with a 15-utensil calorie calculator and 20-flavor browser-local checklist. **web**
 
 ## Contribute
 
