@@ -19,3 +19,4 @@
 - [Indie Products & SaaS](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/indie-products-saas.md)
 - [Design & Media](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/design-media.md)
 - [Web Utilities](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/web-utilities.md)
+- [Other](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/other.md)

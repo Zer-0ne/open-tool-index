@@ -1,0 +1,25 @@
+{
+  "id": "keypad-era",
+  "name": "Keypad Era",
+  "category": "Other",
+  "url": "https://xianliflc.github.io/java_port_games/",
+  "source": "https://github.com/xianliflc/java_port_games",
+  "summary": "Unofficial ports of old J2ME Java phone games with bug fixes and new content, playable in the browser.",
+  "tags": [
+    "games",
+    "j2me",
+    "godot",
+    "webassembly",
+    "retro"
+  ],
+  "interfaces": [
+    "web",
+    "desktop",
+    "mobile"
+  ],
+  "kind": "hosted-product",
+  "pricing": "Free",
+  "license": "not-assessed",
+  "checked": "2026-12-30",
+  "verification": "official-product-site"
+}

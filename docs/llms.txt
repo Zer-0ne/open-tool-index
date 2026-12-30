@@ -18,6 +18,7 @@
 - [Indie Products & SaaS](https://zer-0ne.github.io/open-tool-index/category/indie-products-saas.html)
 - [Design & Media](https://zer-0ne.github.io/open-tool-index/category/design-media.html)
 - [Web Utilities](https://zer-0ne.github.io/open-tool-index/category/web-utilities.html)
+- [Other](https://zer-0ne.github.io/open-tool-index/category/other.html)
 
 ## Trust
 - [Editorial policy](https://zer-0ne.github.io/open-tool-index/editorial-policy.html)

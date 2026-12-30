@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**60 listings** &nbsp;·&nbsp; **11 categories** &nbsp;·&nbsp; Updated 2026-12-30
+**61 listings** &nbsp;·&nbsp; **12 categories** &nbsp;·&nbsp; Updated 2026-12-30
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -35,6 +35,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [Indie Products & SaaS](#indie-products--saas) | 5 | CRM, surveys and analytics |
 | [Design & Media](#design--media) | 5 | Product design, graphics and media editing |
 | [Web Utilities](#web-utilities) | 1 | Browser-based utilities |
+| [Other](#other) | 1 | Other useful software |
 
 ### Browse all tools
 
@@ -133,6 +134,10 @@ Each tool links directly to its official source. Entries are alphabetical within
 ## Web Utilities
 
 - [Eat the Earth Guide](https://www.eattheearthguide.fyi/) — Independent English/Chinese companion for @jakey's Eat the Earth with a 15-utensil calorie calculator and 20-flavor browser-local checklist. **web**
+
+## Other
+
+- [Keypad Era](https://xianliflc.github.io/java_port_games/) — Unofficial ports of old J2ME Java phone games with bug fixes and new content, playable in the browser. **web, desktop, mobile**
 
 ## Contribute
 
