@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 50,
+  "count": 51,
   "entries": [
     {
       "id": "langgraph",
@@ -89,6 +89,30 @@
       "pricing": "Paid from $19/month after a 3-day trial that requires a card",
       "license": "not-assessed",
       "checked": "2026-12-29",
+      "verification": "official-product-site"
+    },
+    {
+      "id": "agent-parts",
+      "name": "Agent Parts",
+      "category": "MCP & Agent Tools",
+      "url": "https://agentparts.dev/data/",
+      "source": "https://agentparts.dev/data/explorer/",
+      "summary": "Search agent tool profiles by interface and check which MCP servers document OAuth and a read-only option on the same connection.",
+      "tags": [
+        "tool discovery",
+        "mcp",
+        "oauth",
+        "read-only access"
+      ],
+      "interfaces": [
+        "mcp",
+        "api",
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Free public reads. REST and MCP share 120 requests per minute per IP.",
+      "license": "not-assessed",
+      "checked": "2026-12-30",
       "verification": "official-product-site"
     },
     {

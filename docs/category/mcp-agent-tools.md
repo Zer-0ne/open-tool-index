@@ -1,6 +1,7 @@
 # MCP & Agent Tools
 
 - [Adspy](https://www.adspy.sh/) — Research a brand's public Meta and Google ads and organic TikTok, YouTube and Instagram posts from Claude, Claude Code or Codex through a hosted MCP server. Tags: mcp, ad-research, advertising, competitor-analysis, social-media. Source: https://www.adspy.sh/connect
+- [Agent Parts](https://agentparts.dev/data/) — Search agent tool profiles by interface and check which MCP servers document OAuth and a read-only option on the same connection. Tags: tool discovery, mcp, oauth, read-only access. Source: https://agentparts.dev/data/explorer/
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Shared MCP messaging server and SQLite hub connecting AI coding agents across 15+ harnesses via channels, DMs, @mention wakeups, voting, and task tracking. Tags: mcp, ai agents, multi-agent, collaboration, sqlite, agent rooms. Source: https://github.com/swswordholy-tech/AgentsChat
 - [Eventtia MCP](https://www.eventtia.com/mcp-server/) — Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from an AI assistant. Tags: mcp, events, attendees, registration. Source: https://github.com/Eventtia/connect-mcp-server
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) — Expose GitHub repositories, issues and pull requests to MCP clients. Tags: mcp, github, source control. Source: https://github.com/github/github-mcp-server
