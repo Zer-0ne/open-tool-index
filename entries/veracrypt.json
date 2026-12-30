@@ -1,0 +1,15 @@
+{
+  "id": "veracrypt",
+  "name": "VeraCrypt",
+  "category": "Privacy & Security",
+  "url": "https://github.com/veracrypt/VeraCrypt",
+  "source": "https://github.com/veracrypt/VeraCrypt",
+  "summary": "Create encrypted volumes and encrypt partitions or drives.",
+  "tags": ["disk encryption", "encryption", "privacy"],
+  "interfaces": ["desktop", "cli"],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "Apache-2.0 and TrueCrypt License 3.0",
+  "checked": "2026-12-30",
+  "verification": "public-nonarchived-repository"
+}

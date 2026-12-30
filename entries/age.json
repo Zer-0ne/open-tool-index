@@ -1,0 +1,15 @@
+{
+  "id": "age",
+  "name": "age",
+  "category": "Privacy & Security",
+  "url": "https://github.com/FiloSottile/age",
+  "source": "https://github.com/FiloSottile/age",
+  "summary": "Encrypt files from the command line or through a Go library.",
+  "tags": ["encryption", "file encryption", "go"],
+  "interfaces": ["cli", "sdk"],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "BSD-3-Clause",
+  "checked": "2026-12-30",
+  "verification": "public-nonarchived-repository"
+}

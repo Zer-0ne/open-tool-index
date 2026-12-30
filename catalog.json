@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 51,
+  "count": 55,
   "entries": [
     {
       "id": "langgraph",
@@ -682,6 +682,28 @@
       "verification": "public-nonarchived-repository"
     },
     {
+      "id": "age",
+      "name": "age",
+      "category": "Privacy & Security",
+      "url": "https://github.com/FiloSottile/age",
+      "source": "https://github.com/FiloSottile/age",
+      "summary": "Encrypt files from the command line or through a Go library.",
+      "tags": [
+        "encryption",
+        "file encryption",
+        "go"
+      ],
+      "interfaces": [
+        "cli",
+        "sdk"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "BSD-3-Clause",
+      "checked": "2026-12-30",
+      "verification": "public-nonarchived-repository"
+    },
+    {
       "id": "authentik",
       "name": "Authentik",
       "category": "Privacy & Security",
@@ -701,6 +723,49 @@
       "pricing": "check-provider",
       "license": "check-repository",
       "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "cryptomator",
+      "name": "Cryptomator",
+      "category": "Privacy & Security",
+      "url": "https://github.com/cryptomator/cryptomator",
+      "source": "https://github.com/cryptomator/cryptomator",
+      "summary": "Encrypt files on your device before syncing them to cloud storage.",
+      "tags": [
+        "encryption",
+        "cloud storage",
+        "privacy"
+      ],
+      "interfaces": [
+        "desktop"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "GPL-3.0 or commercial",
+      "checked": "2026-12-30",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "keepassxc",
+      "name": "KeePassXC",
+      "category": "Privacy & Security",
+      "url": "https://github.com/keepassxreboot/keepassxc",
+      "source": "https://github.com/keepassxreboot/keepassxc",
+      "summary": "Store and manage passwords in a local encrypted database.",
+      "tags": [
+        "password manager",
+        "encryption",
+        "privacy"
+      ],
+      "interfaces": [
+        "desktop",
+        "cli"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "GPL-2.0 or GPL-3.0",
+      "checked": "2026-12-30",
       "verification": "public-nonarchived-repository"
     },
     {
@@ -743,6 +808,28 @@
       "pricing": "check-provider",
       "license": "check-repository",
       "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "veracrypt",
+      "name": "VeraCrypt",
+      "category": "Privacy & Security",
+      "url": "https://github.com/veracrypt/VeraCrypt",
+      "source": "https://github.com/veracrypt/VeraCrypt",
+      "summary": "Create encrypted volumes and encrypt partitions or drives.",
+      "tags": [
+        "disk encryption",
+        "encryption",
+        "privacy"
+      ],
+      "interfaces": [
+        "desktop",
+        "cli"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "Apache-2.0 and TrueCrypt License 3.0",
+      "checked": "2026-12-30",
       "verification": "public-nonarchived-repository"
     },
     {

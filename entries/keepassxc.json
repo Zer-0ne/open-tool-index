@@ -1,0 +1,22 @@
+{
+  "id": "keepassxc",
+  "name": "KeePassXC",
+  "category": "Privacy & Security",
+  "url": "https://github.com/keepassxreboot/keepassxc",
+  "source": "https://github.com/keepassxreboot/keepassxc",
+  "summary": "Store and manage passwords in a local encrypted database.",
+  "tags": [
+    "password manager",
+    "encryption",
+    "privacy"
+  ],
+  "interfaces": [
+    "desktop",
+    "cli"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "GPL-2.0 or GPL-3.0",
+  "checked": "2026-12-30",
+  "verification": "public-nonarchived-repository"
+}

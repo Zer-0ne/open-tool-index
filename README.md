@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**51 listings** &nbsp;·&nbsp; **11 categories** &nbsp;·&nbsp; Updated 2026-12-30
+**55 listings** &nbsp;·&nbsp; **11 categories** &nbsp;·&nbsp; Updated 2026-12-30
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -29,7 +29,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [Developer Tools](#developer-tools) | 8 | API clients, editors and developer environments |
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
 | [Data & Infrastructure](#data--infrastructure) | 3 | Search engines, vectors and caches |
-| [Privacy & Security](#privacy--security) | 3 | Identity, password vaults and security scanning |
+| [Privacy & Security](#privacy--security) | 7 | Identity, password vaults and security scanning |
 | [Productivity & Collaboration](#productivity--collaboration) | 4 | Notes, diagrams and teamwork |
 | [Documents & Files](#documents--files) | 3 | PDF utilities and document management |
 | [Indie Products & SaaS](#indie-products--saas) | 5 | CRM, surveys and analytics |
@@ -88,9 +88,13 @@ Each tool links directly to its official source. Entries are alphabetical within
 
 ## Privacy & Security
 
+- [age](https://github.com/FiloSottile/age) — Encrypt files from the command line or through a Go library. **cli, sdk**
 - [Authentik](https://github.com/goauthentik/authentik) — Manage identity, access and single sign-on. **web, self-hosted**
+- [Cryptomator](https://github.com/cryptomator/cryptomator) — Encrypt files on your device before syncing them to cloud storage. **desktop**
+- [KeePassXC](https://github.com/keepassxreboot/keepassxc) — Store and manage passwords in a local encrypted database. **desktop, cli**
 - [Trivy](https://github.com/aquasecurity/trivy) — Scan software artifacts and configuration for security issues. **cli**
 - [Vaultwarden](https://github.com/dani-garcia/vaultwarden) — Host a server compatible with Bitwarden clients. **self-hosted**
+- [VeraCrypt](https://github.com/veracrypt/VeraCrypt) — Create encrypted volumes and encrypt partitions or drives. **desktop, cli**
 
 ## Productivity & Collaboration
 

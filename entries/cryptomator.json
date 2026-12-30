@@ -1,0 +1,15 @@
+{
+  "id": "cryptomator",
+  "name": "Cryptomator",
+  "category": "Privacy & Security",
+  "url": "https://github.com/cryptomator/cryptomator",
+  "source": "https://github.com/cryptomator/cryptomator",
+  "summary": "Encrypt files on your device before syncing them to cloud storage.",
+  "tags": ["encryption", "cloud storage", "privacy"],
+  "interfaces": ["desktop"],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "GPL-3.0 or commercial",
+  "checked": "2026-12-30",
+  "verification": "public-nonarchived-repository"
+}
