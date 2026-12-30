@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 59,
+  "count": 60,
   "entries": [
     {
       "id": "langgraph",
@@ -400,6 +400,31 @@
       "license": "check-repository",
       "checked": "2026-12-28",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "transcriptfetch",
+      "name": "TranscriptFetch",
+      "category": "MCP & Agent Tools",
+      "url": "https://transcriptfetch.com/",
+      "source": "https://transcriptfetch.com/docs/mcp",
+      "summary": "Get transcripts of YouTube, TikTok and Instagram videos, from one video to whole channels, through a hosted MCP server or REST API.",
+      "tags": [
+        "mcp",
+        "transcripts",
+        "youtube",
+        "tiktok",
+        "instagram"
+      ],
+      "interfaces": [
+        "mcp",
+        "api",
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Paid from $5/month; 50 free credits once at sign-up, no card",
+      "license": "not-assessed",
+      "checked": "2026-12-30",
+      "verification": "official-product-site"
     },
     {
       "id": "bruno",
