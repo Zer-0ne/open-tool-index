@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**61 listings** &nbsp;·&nbsp; **12 categories** &nbsp;·&nbsp; Updated 2026-12-30
+**62 listings** &nbsp;·&nbsp; **12 categories** &nbsp;·&nbsp; Updated 2026-12-30
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -25,7 +25,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | Category | Listings | Find useful tools for |
 | :--- | ---: | :--- |
 | [AI & Agents](#ai--agents) | 3 | Local models, RAG and agent workflows |
-| [MCP & Agent Tools](#mcp--agent-tools) | 15 | MCP servers and protocol discovery |
+| [MCP & Agent Tools](#mcp--agent-tools) | 16 | MCP servers and protocol discovery |
 | [Developer Tools](#developer-tools) | 9 | API clients, editors and developer environments |
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
 | [Data & Infrastructure](#data--infrastructure) | 5 | Search engines, vectors and caches |
@@ -62,6 +62,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 - [Keenable MCP](https://github.com/keenableai/keenable-mcp) — Live web search and page fetch as clean Markdown for MCP clients, through a stdio bridge to the hosted Keenable MCP server. **mcp, api**
 - [MartLLM](https://martllm.com/docs/mcp) — Remote MCP server that makes videos, pictures, music and speech from one prepaid balance, plus a keyless endpoint that lists models and prices a request first. **mcp, api, web**
 - [MCP Registry](https://github.com/modelcontextprotocol/registry) — Discover and publish Model Context Protocol server metadata. **api, self-hosted**
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) — Inspect the signals and provenance returned for an existing model response through a local MCP client. **mcp**
 - [Overdrive Lab Agent](https://overdrivelab.com/agents) — Draft and review brand-specific social posts in a compatible AI app and schedule approved posts via a hosted MCP connector. **mcp, web**
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) — Give MCP clients browser automation through Playwright. **mcp**
 - [TranscriptFetch](https://transcriptfetch.com/) — Get transcripts of YouTube, TikTok and Instagram videos, from one video to whole channels, through a hosted MCP server or REST API. **mcp, api, web**

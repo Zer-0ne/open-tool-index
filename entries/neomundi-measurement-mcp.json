@@ -1,0 +1,20 @@
+{
+  "id": "neomundi-measurement-mcp",
+  "name": "NeoMundi Measurement MCP",
+  "category": "MCP & Agent Tools",
+  "url": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+  "source": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+  "summary": "Inspect the signals and provenance returned for an existing model response through a local MCP client.",
+  "tags": [
+    "measurement",
+    "observability"
+  ],
+  "interfaces": [
+    "mcp"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-30",
+  "verification": "public-nonarchived-repository"
+}
