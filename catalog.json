@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 70,
+  "count": 71,
   "entries": [
     {
       "id": "langgraph",
@@ -1403,6 +1403,29 @@
       "pricing": "check-provider",
       "license": "check-repository",
       "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "orkas-video-studio",
+      "name": "OrkasVideoStudio",
+      "category": "Design & Media",
+      "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+      "source": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+      "summary": "Trim supplied footage, add captions and render an MP4 from a coding agent through a local CLI or MCP server.",
+      "tags": [
+        "video editing",
+        "subtitles",
+        "motion graphics",
+        "coding agents"
+      ],
+      "interfaces": [
+        "cli",
+        "mcp"
+      ],
+      "kind": "public-source",
+      "pricing": "Free local editing. Optional generation may incur provider charges.",
+      "license": "MIT",
+      "checked": "2026-12-31",
       "verification": "public-nonarchived-repository"
     },
     {
