@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 66,
+  "count": 67,
   "entries": [
     {
       "id": "langgraph",
@@ -1422,6 +1422,29 @@
       "pricing": "check-provider",
       "license": "not-assessed",
       "checked": "2026-12-28",
+      "verification": "official-product-site"
+    },
+    {
+      "id": "number-into-roman",
+      "name": "Number Into Roman",
+      "category": "Education & Learning",
+      "url": "https://www.numberintoroman.com/",
+      "source": "https://www.numberintoroman.com/",
+      "summary": "Convert numbers to Roman numerals and back, with conversion tables and explanations.",
+      "tags": [
+        "roman numerals",
+        "number converter",
+        "education",
+        "calculator",
+        "reference"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Free",
+      "license": "not-assessed",
+      "checked": "2026-12-31",
       "verification": "official-product-site"
     },
     {
