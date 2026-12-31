@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 69,
+  "count": 70,
   "entries": [
     {
       "id": "langgraph",
@@ -1316,6 +1316,30 @@
       "license": "check-repository",
       "checked": "2026-12-28",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "fastfaceswap",
+      "name": "FastFaceSwap",
+      "category": "Design & Media",
+      "url": "https://fastfaceswap.live/",
+      "source": "https://fastfaceswap.live/",
+      "summary": "Real-time webcam face swap, anime/3D restyle and live outfit try-on rendered on cloud GPUs and streamed to Zoom, Discord, OBS and Google Meet.",
+      "tags": [
+        "face swap",
+        "webcam",
+        "video calls",
+        "streaming",
+        "virtual camera"
+      ],
+      "interfaces": [
+        "web",
+        "desktop"
+      ],
+      "kind": "hosted-product",
+      "pricing": "60s of free credits; credit packs from $9.90 or optional subscriptions",
+      "license": "not-assessed",
+      "checked": "2026-12-30",
+      "verification": "official-product-site"
     },
     {
       "id": "figma",
