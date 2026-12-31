@@ -1,0 +1,24 @@
+{
+  "id": "xpilot",
+  "name": "XPilot",
+  "category": "Web Utilities",
+  "url": "https://xpilot.one/en/",
+  "source": "https://xpilot.one/en/tools/",
+  "summary": "Tracks seven live X rankings by hourly views and small-account breakouts with browser-local search, weighted 280-character checking, and a 43-tool directory.",
+  "tags": [
+    "twitter",
+    "x-tools",
+    "analytics",
+    "social-media",
+    "writing",
+    "trends"
+  ],
+  "interfaces": [
+    "web"
+  ],
+  "kind": "hosted-product",
+  "pricing": "check-provider",
+  "license": "not-assessed",
+  "checked": "2026-12-31",
+  "verification": "official-product-site"
+}
