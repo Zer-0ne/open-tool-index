@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**65 listings** &nbsp;·&nbsp; **12 categories** &nbsp;·&nbsp; Updated 2026-12-31
+**66 listings** &nbsp;·&nbsp; **12 categories** &nbsp;·&nbsp; Updated 2026-12-31
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -25,7 +25,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | Category | Listings | Find useful tools for |
 | :--- | ---: | :--- |
 | [AI & Agents](#ai--agents) | 3 | Local models, RAG and agent workflows |
-| [MCP & Agent Tools](#mcp--agent-tools) | 18 | MCP servers and protocol discovery |
+| [MCP & Agent Tools](#mcp--agent-tools) | 19 | MCP servers and protocol discovery |
 | [Developer Tools](#developer-tools) | 9 | API clients, editors and developer environments |
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
 | [Data & Infrastructure](#data--infrastructure) | 5 | Search engines, vectors and caches |
@@ -61,6 +61,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 - [Health Vietnam](https://healthvietnam.com/en/ai-agent) — Zero-auth read-only Remote MCP server and browser-private clinical calculator, health quiz, and Vietnam facility directory suite. **mcp, web, api**
 - [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) — Hosted MCP server that lets AI agents query connected advertising, CRM and analytics data in an Improvado workspace. **mcp**
 - [Keenable MCP](https://github.com/keenableai/keenable-mcp) — Live web search and page fetch as clean Markdown for MCP clients, through a stdio bridge to the hosted Keenable MCP server. **mcp, api**
+- [LinkedCamp](https://www.linkedcamp.com/mcp) — Run LinkedIn and email outreach from an AI assistant, including campaigns, leads, a unified inbox, and reports. **web, mcp**
 - [MartLLM](https://martllm.com/docs/mcp) — Remote MCP server that makes videos, pictures, music and speech from one prepaid balance, plus a keyless endpoint that lists models and prices a request first. **mcp, api, web**
 - [MCP Registry](https://github.com/modelcontextprotocol/registry) — Discover and publish Model Context Protocol server metadata. **api, self-hosted**
 - [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) — Inspect the signals and provenance returned for an existing model response through a local MCP client. **mcp**

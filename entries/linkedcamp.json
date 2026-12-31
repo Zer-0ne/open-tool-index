@@ -1,0 +1,25 @@
+{
+  "id": "linkedcamp",
+  "name": "LinkedCamp",
+  "category": "MCP & Agent Tools",
+  "url": "https://www.linkedcamp.com/mcp",
+  "source": "https://docs.linkedcamp.com/mcp/overview",
+  "summary": "Run LinkedIn and email outreach from an AI assistant, including campaigns, leads, a unified inbox, and reports.",
+  "tags": [
+    "linkedin",
+    "outreach",
+    "cold-email",
+    "lead-generation",
+    "sales",
+    "mcp"
+  ],
+  "interfaces": [
+    "web",
+    "mcp"
+  ],
+  "kind": "hosted-product",
+  "pricing": "Paid, from $79/month; no free plan",
+  "license": "not-assessed",
+  "checked": "2026-12-31",
+  "verification": "official-product-site"
+}
