@@ -1,5 +1,6 @@
 # Design & Media
 
+- [FastFaceSwap](https://fastfaceswap.live/) — Real-time webcam face swap, anime/3D restyle and live outfit try-on rendered on cloud GPUs and streamed to Zoom, Discord, OBS and Google Meet. Tags: face swap, webcam, video calls, streaming, virtual camera. Source: https://fastfaceswap.live/
 - [Figma](https://www.figma.com/) — Design interfaces and collaborate on prototypes with teammates. Tags: ui ux, design, prototyping. Source: https://www.figma.com/ui-design-tool/
 - [LobbyClip](https://www.lobbyclip.com/) — Combines two photos of friends, couples or pets into hotel-lobby duo videos, with free layout previews and paid MP4 generation. Tags: photo-to-video, two-photo, creative video. Source: https://www.lobbyclip.com/
 - [LosslessCut](https://github.com/mifi/lossless-cut) — Trim and rearrange media without unnecessary re-encoding. Tags: video editor, ffmpeg, trim. Source: https://github.com/mifi/lossless-cut
