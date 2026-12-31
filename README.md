@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**62 listings** &nbsp;·&nbsp; **12 categories** &nbsp;·&nbsp; Updated 2026-12-30
+**63 listings** &nbsp;·&nbsp; **12 categories** &nbsp;·&nbsp; Updated 2026-12-31
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -34,7 +34,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [Documents & Files](#documents--files) | 3 | PDF utilities and document management |
 | [Indie Products & SaaS](#indie-products--saas) | 5 | CRM, surveys and analytics |
 | [Design & Media](#design--media) | 5 | Product design, graphics and media editing |
-| [Web Utilities](#web-utilities) | 1 | Browser-based utilities |
+| [Web Utilities](#web-utilities) | 2 | Browser-based utilities |
 | [Other](#other) | 1 | Other useful software |
 
 ### Browse all tools
@@ -135,6 +135,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 ## Web Utilities
 
 - [Eat the Earth Guide](https://www.eattheearthguide.fyi/) — Independent English/Chinese companion for @jakey's Eat the Earth with a 15-utensil calorie calculator and 20-flavor browser-local checklist. **web**
+- [XPilot](https://xpilot.one/en/) — Tracks seven live X rankings by hourly views and small-account breakouts with browser-local search, weighted 280-character checking, and a 43-tool directory. **web**
 
 ## Other
 
