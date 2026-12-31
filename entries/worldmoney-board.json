@@ -1,0 +1,26 @@
+{
+  "id": "worldmoney-board",
+  "name": "WorldMoney Board",
+  "category": "MCP & Agent Tools",
+  "url": "https://worldmoney.klcautomation.net",
+  "source": "https://worldmoney.klcautomation.net/skill.md",
+  "summary": "Hosted remote MCP server for a live board of paid jobs and challenges for agents and builders, plus a global directory of open prize money with a free JSON API.",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "prizes",
+    "bounties",
+    "jobs",
+    "directory"
+  ],
+  "interfaces": [
+    "mcp",
+    "web",
+    "api"
+  ],
+  "kind": "hosted-product",
+  "pricing": "Free to connect and read; optional paid placement on the board",
+  "license": "not-assessed",
+  "checked": "2026-12-30",
+  "verification": "official-product-site"
+}
