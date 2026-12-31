@@ -1,5 +1,6 @@
 # Web Utilities
 
 - [Eat the Earth Guide](https://www.eattheearthguide.fyi/) — Independent English/Chinese companion for @jakey's Eat the Earth with a 15-utensil calorie calculator and 20-flavor browser-local checklist. Tags: gaming, calorie-calculator, utensil-upgrades, flavor-checklist, bilingual. Source: https://www.eattheearthguide.fyi/
+- [HYROX Training Plan Generator](https://hyrox-training-plan-sepia.vercel.app/) — Build a free 4, 8 or 12 week HYROX training plan by level and training days, with station order, division loads and a finish-time estimate. Tags: hyrox, fitness, training-plan, calculator. Source: https://hyrox-training-plan-sepia.vercel.app/
 - [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) — Free calculator for US Whatnot sellers: commission by category and four-week sales tier, payment processing, payout and break-even price. Tags: whatnot, seller-fees, calculator, ecommerce, live-selling. Source: https://github.com/KEithwy1030/whatnot-fee-calculator
 - [XPilot](https://xpilot.one/en/) — Tracks seven live X rankings by hourly views and small-account breakouts with browser-local search, weighted 280-character checking, and a 43-tool directory. Tags: twitter, x-tools, analytics, social-media, writing, trends. Source: https://xpilot.one/en/tools/

@@ -1,0 +1,22 @@
+{
+  "id": "hyrox-training-plan-generator",
+  "name": "HYROX Training Plan Generator",
+  "category": "Web Utilities",
+  "url": "https://hyrox-training-plan-sepia.vercel.app/",
+  "source": "https://hyrox-training-plan-sepia.vercel.app/",
+  "summary": "Build a free 4, 8 or 12 week HYROX training plan by level and training days, with station order, division loads and a finish-time estimate.",
+  "tags": [
+    "hyrox",
+    "fitness",
+    "training-plan",
+    "calculator"
+  ],
+  "interfaces": [
+    "web"
+  ],
+  "kind": "hosted-product",
+  "pricing": "Free, no sign-up",
+  "license": "not-assessed",
+  "checked": "2026-12-31",
+  "verification": "official-product-site"
+}

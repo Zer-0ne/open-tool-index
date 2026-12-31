@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 68,
+  "count": 69,
   "entries": [
     {
       "id": "langgraph",
@@ -1468,6 +1468,28 @@
       "pricing": "Calculator and checklist free without signup",
       "license": "not-assessed",
       "checked": "2026-12-30",
+      "verification": "official-product-site"
+    },
+    {
+      "id": "hyrox-training-plan-generator",
+      "name": "HYROX Training Plan Generator",
+      "category": "Web Utilities",
+      "url": "https://hyrox-training-plan-sepia.vercel.app/",
+      "source": "https://hyrox-training-plan-sepia.vercel.app/",
+      "summary": "Build a free 4, 8 or 12 week HYROX training plan by level and training days, with station order, division loads and a finish-time estimate.",
+      "tags": [
+        "hyrox",
+        "fitness",
+        "training-plan",
+        "calculator"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Free, no sign-up",
+      "license": "not-assessed",
+      "checked": "2026-12-31",
       "verification": "official-product-site"
     },
     {
