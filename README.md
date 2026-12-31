@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**71 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-01
+**71 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2026-12-31
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
