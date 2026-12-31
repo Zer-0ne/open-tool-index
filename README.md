@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**69 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2026-12-31
+**70 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2026-12-31
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -33,7 +33,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [Productivity & Collaboration](#productivity--collaboration) | 4 | Notes, diagrams and teamwork |
 | [Documents & Files](#documents--files) | 3 | PDF utilities and document management |
 | [Indie Products & SaaS](#indie-products--saas) | 5 | CRM, surveys and analytics |
-| [Design & Media](#design--media) | 5 | Product design, graphics and media editing |
+| [Design & Media](#design--media) | 6 | Product design, graphics and media editing |
 | [Education & Learning](#education--learning) | 1 | Learning and education |
 | [Web Utilities](#web-utilities) | 4 | Browser-based utilities |
 | [Other](#other) | 1 | Other useful software |
@@ -130,6 +130,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 
 ## Design & Media
 
+- [FastFaceSwap](https://fastfaceswap.live/) — Real-time webcam face swap, anime/3D restyle and live outfit try-on rendered on cloud GPUs and streamed to Zoom, Discord, OBS and Google Meet. **web, desktop**
 - [Figma](https://www.figma.com/) — Design interfaces and collaborate on prototypes with teammates. **web, desktop**
 - [LobbyClip](https://www.lobbyclip.com/) — Combines two photos of friends, couples or pets into hotel-lobby duo videos, with free layout previews and paid MP4 generation. **web**
 - [LosslessCut](https://github.com/mifi/lossless-cut) — Trim and rearrange media without unnecessary re-encoding. **desktop**
