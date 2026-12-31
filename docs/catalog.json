@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 63,
+  "count": 64,
   "entries": [
     {
       "id": "langgraph",
@@ -141,6 +141,31 @@
       "pricing": "check-provider",
       "license": "Apache-2.0",
       "checked": "2026-12-29",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "ai-k-stock-data",
+      "name": "AI K-Stock Data",
+      "category": "MCP & Agent Tools",
+      "url": "https://aikstockdata.com/en/mcp",
+      "source": "https://github.com/na77tech-creator/aikstockdata",
+      "summary": "Free keyless remote MCP server and static JSON API for South Korean equities: T+1 KOSPI/KOSDAQ/KONEX closing prices, DART filing receipt times, and earnings (no ETFs).",
+      "tags": [
+        "korea",
+        "stocks",
+        "finance",
+        "dart",
+        "market-data"
+      ],
+      "interfaces": [
+        "mcp",
+        "api",
+        "web"
+      ],
+      "kind": "public-source",
+      "pricing": "Free (non-commercial with attribution; no commercial redistribution)",
+      "license": "MIT (code) / aiksd-public-1.2 (data)",
+      "checked": "2026-12-31",
       "verification": "public-nonarchived-repository"
     },
     {
