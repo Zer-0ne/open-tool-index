@@ -1,0 +1,15 @@
+{
+  "name": "Number Into Roman",
+  "slug": "number-into-roman",
+  "url": "https://www.numberintoroman.com/",
+  "source_url": "",
+  "summary": "Convert numbers to Roman numerals and back, with conversion tables and explanations.",
+  "category": "Education & Learning",
+  "tags": ["roman numerals", "number converter", "education", "calculator", "reference"],
+  "pricing": "Free",
+  "license": "Hosted service",
+  "self_hosted": false,
+  "interfaces": ["web"],
+  "source": "Official website",
+  "updated": "2026-12-31"
+}
