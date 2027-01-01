@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**71 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2026-12-31
+**72 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-01
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -29,7 +29,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [Developer Tools](#developer-tools) | 9 | API clients, editors and developer environments |
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
 | [Data & Infrastructure](#data--infrastructure) | 5 | Search engines, vectors and caches |
-| [Privacy & Security](#privacy--security) | 7 | Identity, password vaults and security scanning |
+| [Privacy & Security](#privacy--security) | 8 | Identity, password vaults and security scanning |
 | [Productivity & Collaboration](#productivity--collaboration) | 4 | Notes, diagrams and teamwork |
 | [Documents & Files](#documents--files) | 3 | PDF utilities and document management |
 | [Indie Products & SaaS](#indie-products--saas) | 5 | CRM, surveys and analytics |
@@ -100,6 +100,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 ## Privacy & Security
 
 - [age](https://github.com/FiloSottile/age) — Encrypt files from the command line or through a Go library. **cli, sdk**
+- [agentleak](https://github.com/Mayanknishad9/agentleak) — Find API keys and passwords that AI coding agents saved in local session logs, and redact them. **cli, web**
 - [Authentik](https://github.com/goauthentik/authentik) — Manage identity, access and single sign-on. **web, self-hosted**
 - [Cryptomator](https://github.com/cryptomator/cryptomator) — Encrypt files on your device before syncing them to cloud storage. **desktop**
 - [KeePassXC](https://github.com/keepassxreboot/keepassxc) — Store and manage passwords in a local encrypted database. **desktop, cli**

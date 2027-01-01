@@ -1,0 +1,22 @@
+{
+  "id": "agentleak",
+  "name": "agentleak",
+  "category": "Privacy & Security",
+  "url": "https://github.com/Mayanknishad9/agentleak",
+  "source": "https://github.com/Mayanknishad9/agentleak",
+  "summary": "Find API keys and passwords that AI coding agents saved in local session logs, and redact them.",
+  "tags": [
+    "secret scanning",
+    "ai coding agents",
+    "redaction"
+  ],
+  "interfaces": [
+    "cli",
+    "web"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "Apache-2.0",
+  "checked": "2027-01-01",
+  "verification": "public-nonarchived-repository"
+}
