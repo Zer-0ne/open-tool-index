@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 75,
+  "count": 76,
   "entries": [
     {
       "id": "langgraph",
@@ -470,6 +470,31 @@
       "license": "check-repository",
       "checked": "2026-12-28",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "shiqu-mcp",
+      "name": "Shiqu MCP",
+      "category": "MCP & Agent Tools",
+      "url": "https://www.shiqu.net/mcp",
+      "source": "https://www.shiqu.net/mcp",
+      "summary": "Search new tech products, browse daily, weekly and monthly rankings, and read product details through a hosted remote MCP server.",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "product-discovery",
+        "rankings",
+        "search"
+      ],
+      "interfaces": [
+        "mcp",
+        "web",
+        "api"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Free",
+      "license": "not-assessed",
+      "checked": "2027-01-02",
+      "verification": "official-product-site"
     },
     {
       "id": "transcriptfetch",
