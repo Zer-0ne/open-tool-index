@@ -1,0 +1,25 @@
+{
+  "id": "palapili",
+  "name": "PalaPili",
+  "category": "Design & Media",
+  "url": "https://palapili.com/",
+  "source": "https://palapili.com/",
+  "summary": "Online studio for making AI videos, images and audio, with model-based generation and a shared credit balance.",
+  "tags": [
+    "ai-video",
+    "ai-image",
+    "ai-audio",
+    "generator",
+    "creative-studio",
+    "text-to-video"
+  ],
+  "interfaces": [
+    "web",
+    "mcp"
+  ],
+  "kind": "hosted-product",
+  "pricing": "Free credits on sign-up; paid monthly plans and credit packs",
+  "license": "not-assessed",
+  "checked": "2027-01-02",
+  "verification": "official-product-site"
+}
