@@ -1,0 +1,24 @@
+{
+  "id": "shelf-travel",
+  "name": "Shelf Travel",
+  "category": "MCP & Agent Tools",
+  "url": "https://tripshelf.pages.dev/connect/",
+  "source": "https://github.com/CYSCYS14/seoulshelf-mcp",
+  "summary": "Hosted read-only MCP server for day-by-day trip plans in Korea and 21 other countries, with cost estimates, travel times, duty-free rules and booking links.",
+  "tags": [
+    "mcp",
+    "travel",
+    "itinerary",
+    "trip-planning",
+    "korea",
+    "duty-free"
+  ],
+  "interfaces": [
+    "mcp"
+  ],
+  "kind": "hosted-product",
+  "pricing": "Free, no account or API key",
+  "license": "not-assessed",
+  "checked": "2027-01-02",
+  "verification": "official-product-site"
+}
