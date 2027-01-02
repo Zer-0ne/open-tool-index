@@ -1,0 +1,24 @@
+{
+  "id": "resizeimage-dev",
+  "name": "ResizeImage.dev",
+  "category": "Web Utilities",
+  "url": "https://resizeimage.dev/",
+  "source": "https://resizeimage.dev/",
+  "summary": "Resize, crop and convert images in the browser, client-side, with no upload of the file to a server.",
+  "tags": [
+    "image-resizer",
+    "image-editor",
+    "browser",
+    "privacy",
+    "no-upload",
+    "photos"
+  ],
+  "interfaces": [
+    "web"
+  ],
+  "kind": "hosted-product",
+  "pricing": "Free to use in the browser",
+  "license": "not-assessed",
+  "checked": "2027-01-02",
+  "verification": "official-product-site"
+}

@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**72 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-01
+**73 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-02
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -35,7 +35,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [Indie Products & SaaS](#indie-products--saas) | 5 | CRM, surveys and analytics |
 | [Design & Media](#design--media) | 7 | Product design, graphics and media editing |
 | [Education & Learning](#education--learning) | 1 | Learning and education |
-| [Web Utilities](#web-utilities) | 4 | Browser-based utilities |
+| [Web Utilities](#web-utilities) | 5 | Browser-based utilities |
 | [Other](#other) | 1 | Other useful software |
 
 ### Browse all tools
@@ -147,6 +147,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 
 - [Eat the Earth Guide](https://www.eattheearthguide.fyi/) — Independent English/Chinese companion for @jakey's Eat the Earth with a 15-utensil calorie calculator and 20-flavor browser-local checklist. **web**
 - [HYROX Training Plan Generator](https://hyrox-training-plan-sepia.vercel.app/) — Build a free 4, 8 or 12 week HYROX training plan by level and training days, with station order, division loads and a finish-time estimate. **web**
+- [ResizeImage.dev](https://resizeimage.dev/) — Resize, crop and convert images in the browser, client-side, with no upload of the file to a server. **web**
 - [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) — Free calculator for US Whatnot sellers: commission by category and four-week sales tier, payment processing, payout and break-even price. **web**
 - [XPilot](https://xpilot.one/en/) — Tracks seven live X rankings by hourly views and small-account breakouts with browser-local search, weighted 280-character checking, and a 43-tool directory. **web**
 
