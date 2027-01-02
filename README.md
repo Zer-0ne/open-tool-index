@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**76 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-02
+**77 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-02
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -25,7 +25,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | Category | Listings | Find useful tools for |
 | :--- | ---: | :--- |
 | [AI & Agents](#ai--agents) | 3 | Local models, RAG and agent workflows |
-| [MCP & Agent Tools](#mcp--agent-tools) | 20 | MCP servers and protocol discovery |
+| [MCP & Agent Tools](#mcp--agent-tools) | 21 | MCP servers and protocol discovery |
 | [Developer Tools](#developer-tools) | 9 | API clients, editors and developer environments |
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
 | [Data & Infrastructure](#data--infrastructure) | 5 | Search engines, vectors and caches |
@@ -68,6 +68,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 - [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) — Inspect the signals and provenance returned for an existing model response through a local MCP client. **mcp**
 - [Overdrive Lab Agent](https://overdrivelab.com/agents) — Draft and review brand-specific social posts in a compatible AI app and schedule approved posts via a hosted MCP connector. **mcp, web**
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) — Give MCP clients browser automation through Playwright. **mcp**
+- [Shelf Travel](https://tripshelf.pages.dev/connect/) — Hosted read-only MCP server for day-by-day trip plans in Korea and 21 other countries, with cost estimates, travel times, duty-free rules and booking links. **mcp**
 - [Shiqu MCP](https://www.shiqu.net/mcp) — Search new tech products, browse daily, weekly and monthly rankings, and read product details through a hosted remote MCP server. **mcp, web, api**
 - [TranscriptFetch](https://transcriptfetch.com/) — Get transcripts of YouTube, TikTok and Instagram videos, from one video to whole channels, through a hosted MCP server or REST API. **mcp, api, web**
 - [WorldMoney Board](https://worldmoney.klcautomation.net) — Hosted remote MCP server for a live board of paid jobs and challenges for agents and builders, plus a global directory of open prize money with a free JSON API. **mcp, web, api**
