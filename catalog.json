@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 73,
+  "count": 74,
   "entries": [
     {
       "id": "langgraph",
@@ -1140,6 +1140,32 @@
       "license": "check-repository",
       "checked": "2026-12-28",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "screentell",
+      "name": "Screentell",
+      "category": "Productivity & Collaboration",
+      "url": "https://screentell.com/",
+      "source": "https://screentell.com/",
+      "summary": "Record screen, camera and audio in the browser on Mac, Windows and Linux, with focus zoom, 3D motion and annotations, and no desktop app to install.",
+      "tags": [
+        "screen-recorder",
+        "screen-capture",
+        "browser",
+        "video-editor",
+        "mac",
+        "windows",
+        "linux",
+        "webcam"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Free plan with paid Pro and lifetime options",
+      "license": "not-assessed",
+      "checked": "2027-01-02",
+      "verification": "official-product-site"
     },
     {
       "id": "take-dictation",

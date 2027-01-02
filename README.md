@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**73 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-02
+**74 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-02
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -30,7 +30,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
 | [Data & Infrastructure](#data--infrastructure) | 5 | Search engines, vectors and caches |
 | [Privacy & Security](#privacy--security) | 8 | Identity, password vaults and security scanning |
-| [Productivity & Collaboration](#productivity--collaboration) | 4 | Notes, diagrams and teamwork |
+| [Productivity & Collaboration](#productivity--collaboration) | 5 | Notes, diagrams and teamwork |
 | [Documents & Files](#documents--files) | 3 | PDF utilities and document management |
 | [Indie Products & SaaS](#indie-products--saas) | 5 | CRM, surveys and analytics |
 | [Design & Media](#design--media) | 7 | Product design, graphics and media editing |
@@ -113,6 +113,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 - [AFFiNE](https://github.com/toeverything/AFFiNE) — Combine documents, whiteboards and collaborative planning. **web, desktop, self-hosted**
 - [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) — Organize documents, tasks and projects in a workspace. **web, desktop, mobile, self-hosted**
 - [Excalidraw](https://github.com/excalidraw/excalidraw) — Draw diagrams and collaborative whiteboard sketches. **web, sdk**
+- [Screentell](https://screentell.com/) — Record screen, camera and audio in the browser on Mac, Windows and Linux, with focus zoom, 3D motion and annotations, and no desktop app to install. **web**
 - [Take Dictation](https://takedictation.com/) — Dictate English at the cursor with on-device recognition and cleanup on Apple silicon Macs running macOS 26 or later. **desktop**
 
 ## Documents & Files
