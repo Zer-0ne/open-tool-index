@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**72 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-01
+**73 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-02
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -33,7 +33,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [Productivity & Collaboration](#productivity--collaboration) | 4 | Notes, diagrams and teamwork |
 | [Documents & Files](#documents--files) | 3 | PDF utilities and document management |
 | [Indie Products & SaaS](#indie-products--saas) | 5 | CRM, surveys and analytics |
-| [Design & Media](#design--media) | 7 | Product design, graphics and media editing |
+| [Design & Media](#design--media) | 8 | Product design, graphics and media editing |
 | [Education & Learning](#education--learning) | 1 | Learning and education |
 | [Web Utilities](#web-utilities) | 4 | Browser-based utilities |
 | [Other](#other) | 1 | Other useful software |
@@ -136,6 +136,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 - [LobbyClip](https://www.lobbyclip.com/) — Combines two photos of friends, couples or pets into hotel-lobby duo videos, with free layout previews and paid MP4 generation. **web**
 - [LosslessCut](https://github.com/mifi/lossless-cut) — Trim and rearrange media without unnecessary re-encoding. **desktop**
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) — Trim supplied footage, add captions and render an MP4 from a coding agent through a local CLI or MCP server. **cli, mcp**
+- [PalaPili](https://palapili.com/) — Online studio for making AI videos, images and audio, with model-based generation and a shared credit balance. **web**
 - [Penpot](https://github.com/penpot/penpot) — Design interfaces and prototypes in a collaborative workspace. **web, self-hosted**
 - [Photopea](https://www.photopea.com/) — Edit photos and layered graphics directly in a web browser. **web**
 
