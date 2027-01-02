@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 72,
+  "count": 73,
   "entries": [
     {
       "id": "langgraph",
@@ -1229,6 +1229,30 @@
       "license": "check-repository",
       "checked": "2026-12-28",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "aitrustlist",
+      "name": "AITrustList",
+      "category": "Indie Products & SaaS",
+      "url": "https://aitrustlist.com/",
+      "source": "https://aitrustlist.com/",
+      "summary": "Free public directory that ranks AI software by estimated monthly visits and month-over-month growth, with dated editorial verdicts and lifetime deal tracking.",
+      "tags": [
+        "ai-tools",
+        "directory",
+        "software-directory",
+        "rankings",
+        "market-intelligence",
+        "deal-tracker"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Free to browse; optional paid listing boosts",
+      "license": "not-assessed",
+      "checked": "2027-01-02",
+      "verification": "official-product-site"
     },
     {
       "id": "formbricks",

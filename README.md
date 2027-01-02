@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**72 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-01
+**73 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-02
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -32,7 +32,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [Privacy & Security](#privacy--security) | 8 | Identity, password vaults and security scanning |
 | [Productivity & Collaboration](#productivity--collaboration) | 4 | Notes, diagrams and teamwork |
 | [Documents & Files](#documents--files) | 3 | PDF utilities and document management |
-| [Indie Products & SaaS](#indie-products--saas) | 5 | CRM, surveys and analytics |
+| [Indie Products & SaaS](#indie-products--saas) | 6 | CRM, surveys and analytics |
 | [Design & Media](#design--media) | 7 | Product design, graphics and media editing |
 | [Education & Learning](#education--learning) | 1 | Learning and education |
 | [Web Utilities](#web-utilities) | 4 | Browser-based utilities |
@@ -123,6 +123,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 
 ## Indie Products & SaaS
 
+- [AITrustList](https://aitrustlist.com/) — Free public directory that ranks AI software by estimated monthly visits and month-over-month growth, with dated editorial verdicts and lifetime deal tracking. **web**
 - [Formbricks](https://github.com/formbricks/formbricks) — Run surveys and gather user feedback. **web, self-hosted**
 - [Plausible Community Edition](https://github.com/plausible/analytics) — Collect website analytics with a privacy-oriented approach. **web, self-hosted**
 - [QuickSinq](https://quicksinq.com/) — Review supported PayPal Business sales and separately itemized fees before sending approved entries to Wave Accounting. **web**
