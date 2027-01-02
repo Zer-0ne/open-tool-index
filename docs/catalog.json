@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 78,
+  "count": 79,
   "entries": [
     {
       "id": "langgraph",
@@ -1480,6 +1480,28 @@
       "pricing": "check-provider",
       "license": "not-assessed",
       "checked": "2026-12-28",
+      "verification": "official-product-site"
+    },
+    {
+      "id": "genplenty",
+      "name": "GenPlenty",
+      "category": "Design & Media",
+      "url": "https://genplenty.com/",
+      "source": "https://genplenty.com/image-to-video",
+      "summary": "Turn a still image into a video with a motion prompt and preview the credit estimate before rendering.",
+      "tags": [
+        "video-generation",
+        "image-generation",
+        "animation"
+      ],
+      "interfaces": [
+        "web",
+        "mcp"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Paid subscription with credits for generation",
+      "license": "not-assessed",
+      "checked": "2027-01-02",
       "verification": "official-product-site"
     },
     {
