@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**77 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-02
+**78 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-02
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -25,7 +25,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | Category | Listings | Find useful tools for |
 | :--- | ---: | :--- |
 | [AI & Agents](#ai--agents) | 3 | Local models, RAG and agent workflows |
-| [MCP & Agent Tools](#mcp--agent-tools) | 21 | MCP servers and protocol discovery |
+| [MCP & Agent Tools](#mcp--agent-tools) | 22 | MCP servers and protocol discovery |
 | [Developer Tools](#developer-tools) | 9 | API clients, editors and developer environments |
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
 | [Data & Infrastructure](#data--infrastructure) | 5 | Search engines, vectors and caches |
@@ -65,6 +65,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 - [LinkedCamp](https://www.linkedcamp.com/mcp) — Run LinkedIn and email outreach from an AI assistant, including campaigns, leads, a unified inbox, and reports. **web, mcp**
 - [MartLLM](https://martllm.com/docs/mcp) — Remote MCP server that makes videos, pictures, music and speech from one prepaid balance, plus a keyless endpoint that lists models and prices a request first. **mcp, api, web**
 - [MCP Registry](https://github.com/modelcontextprotocol/registry) — Discover and publish Model Context Protocol server metadata. **api, self-hosted**
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/) — Read live crypto news ranked by market impact on the web or through a free remote MCP server with 15 read-only tools and no API key. **web, mcp**
 - [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) — Inspect the signals and provenance returned for an existing model response through a local MCP client. **mcp**
 - [Overdrive Lab Agent](https://overdrivelab.com/agents) — Draft and review brand-specific social posts in a compatible AI app and schedule approved posts via a hosted MCP connector. **mcp, web**
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) — Give MCP clients browser automation through Playwright. **mcp**

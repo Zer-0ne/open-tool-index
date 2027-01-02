@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 77,
+  "count": 78,
   "entries": [
     {
       "id": "langgraph",
@@ -406,6 +406,28 @@
       "license": "check-repository",
       "checked": "2026-12-28",
       "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "mooncatcher-wire",
+      "name": "Mooncatcher Wire",
+      "category": "MCP & Agent Tools",
+      "url": "https://www.mooncatcherwire.com/",
+      "source": "https://www.mooncatcherwire.com/agents/",
+      "summary": "Read live crypto news ranked by market impact on the web or through a free remote MCP server with 15 read-only tools and no API key.",
+      "tags": [
+        "mcp",
+        "crypto",
+        "news"
+      ],
+      "interfaces": [
+        "web",
+        "mcp"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Free",
+      "license": "not-assessed",
+      "checked": "2027-01-02",
+      "verification": "official-product-site"
     },
     {
       "id": "neomundi-measurement-mcp",
