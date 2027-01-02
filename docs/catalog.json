@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 73,
+  "count": 75,
   "entries": [
     {
       "id": "langgraph",
@@ -1142,6 +1142,32 @@
       "verification": "public-nonarchived-repository"
     },
     {
+      "id": "screentell",
+      "name": "Screentell",
+      "category": "Productivity & Collaboration",
+      "url": "https://screentell.com/",
+      "source": "https://screentell.com/",
+      "summary": "Record screen, camera and audio in the browser on Mac, Windows and Linux, with focus zoom, 3D motion and annotations, and no desktop app to install.",
+      "tags": [
+        "screen-recorder",
+        "screen-capture",
+        "browser",
+        "video-editor",
+        "mac",
+        "windows",
+        "linux",
+        "webcam"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Free plan with paid Pro and lifetime options",
+      "license": "not-assessed",
+      "checked": "2027-01-02",
+      "verification": "official-product-site"
+    },
+    {
       "id": "take-dictation",
       "name": "Take Dictation",
       "category": "Productivity & Collaboration",
@@ -1466,7 +1492,8 @@
         "text-to-video"
       ],
       "interfaces": [
-        "web"
+        "web",
+        "mcp"
       ],
       "kind": "hosted-product",
       "pricing": "Free credits on sign-up; paid monthly plans and credit packs",
@@ -1583,6 +1610,30 @@
       "pricing": "Free, no sign-up",
       "license": "not-assessed",
       "checked": "2026-12-31",
+      "verification": "official-product-site"
+    },
+    {
+      "id": "resizeimage-dev",
+      "name": "ResizeImage.dev",
+      "category": "Web Utilities",
+      "url": "https://resizeimage.dev/",
+      "source": "https://resizeimage.dev/",
+      "summary": "Resize, crop and convert images in the browser, client-side, with no upload of the file to a server.",
+      "tags": [
+        "image-resizer",
+        "image-editor",
+        "browser",
+        "privacy",
+        "no-upload",
+        "photos"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Free to use in the browser",
+      "license": "not-assessed",
+      "checked": "2027-01-02",
       "verification": "official-product-site"
     },
     {

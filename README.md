@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**73 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-02
+**75 listings** &nbsp;·&nbsp; **13 categories** &nbsp;·&nbsp; Updated 2027-01-02
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -30,12 +30,12 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
 | [Data & Infrastructure](#data--infrastructure) | 5 | Search engines, vectors and caches |
 | [Privacy & Security](#privacy--security) | 8 | Identity, password vaults and security scanning |
-| [Productivity & Collaboration](#productivity--collaboration) | 4 | Notes, diagrams and teamwork |
+| [Productivity & Collaboration](#productivity--collaboration) | 5 | Notes, diagrams and teamwork |
 | [Documents & Files](#documents--files) | 3 | PDF utilities and document management |
 | [Indie Products & SaaS](#indie-products--saas) | 5 | CRM, surveys and analytics |
 | [Design & Media](#design--media) | 8 | Product design, graphics and media editing |
 | [Education & Learning](#education--learning) | 1 | Learning and education |
-| [Web Utilities](#web-utilities) | 4 | Browser-based utilities |
+| [Web Utilities](#web-utilities) | 5 | Browser-based utilities |
 | [Other](#other) | 1 | Other useful software |
 
 ### Browse all tools
@@ -113,6 +113,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 - [AFFiNE](https://github.com/toeverything/AFFiNE) — Combine documents, whiteboards and collaborative planning. **web, desktop, self-hosted**
 - [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) — Organize documents, tasks and projects in a workspace. **web, desktop, mobile, self-hosted**
 - [Excalidraw](https://github.com/excalidraw/excalidraw) — Draw diagrams and collaborative whiteboard sketches. **web, sdk**
+- [Screentell](https://screentell.com/) — Record screen, camera and audio in the browser on Mac, Windows and Linux, with focus zoom, 3D motion and annotations, and no desktop app to install. **web**
 - [Take Dictation](https://takedictation.com/) — Dictate English at the cursor with on-device recognition and cleanup on Apple silicon Macs running macOS 26 or later. **desktop**
 
 ## Documents & Files
@@ -136,7 +137,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 - [LobbyClip](https://www.lobbyclip.com/) — Combines two photos of friends, couples or pets into hotel-lobby duo videos, with free layout previews and paid MP4 generation. **web**
 - [LosslessCut](https://github.com/mifi/lossless-cut) — Trim and rearrange media without unnecessary re-encoding. **desktop**
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) — Trim supplied footage, add captions and render an MP4 from a coding agent through a local CLI or MCP server. **cli, mcp**
-- [PalaPili](https://palapili.com/) — Online studio for making AI videos, images and audio, with model-based generation and a shared credit balance. **web**
+- [PalaPili](https://palapili.com/) — Online studio for making AI videos, images and audio, with model-based generation and a shared credit balance. **web, mcp**
 - [Penpot](https://github.com/penpot/penpot) — Design interfaces and prototypes in a collaborative workspace. **web, self-hosted**
 - [Photopea](https://www.photopea.com/) — Edit photos and layered graphics directly in a web browser. **web**
 
@@ -148,6 +149,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 
 - [Eat the Earth Guide](https://www.eattheearthguide.fyi/) — Independent English/Chinese companion for @jakey's Eat the Earth with a 15-utensil calorie calculator and 20-flavor browser-local checklist. **web**
 - [HYROX Training Plan Generator](https://hyrox-training-plan-sepia.vercel.app/) — Build a free 4, 8 or 12 week HYROX training plan by level and training days, with station order, division loads and a finish-time estimate. **web**
+- [ResizeImage.dev](https://resizeimage.dev/) — Resize, crop and convert images in the browser, client-side, with no upload of the file to a server. **web**
 - [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) — Free calculator for US Whatnot sellers: commission by category and four-week sales tier, payment processing, payout and break-even price. **web**
 - [XPilot](https://xpilot.one/en/) — Tracks seven live X rankings by hourly views and small-account breakouts with browser-local search, weighted 280-character checking, and a 43-tool directory. **web**
 

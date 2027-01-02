@@ -14,7 +14,8 @@
     "text-to-video"
   ],
   "interfaces": [
-    "web"
+    "web",
+    "mcp"
   ],
   "kind": "hosted-product",
   "pricing": "Free credits on sign-up; paid monthly plans and credit packs",
